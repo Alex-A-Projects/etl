@@ -16,16 +16,8 @@ attributed to campaigns that don't exist, the same person counted twice, and
 dates that quietly turn into blanks. Every number the marketing team reports
 on inherits those errors.
 
-**The pipeline — three steps.**
-
-1. **Copy the raw files into Bronze**, untouched, so there is always a record
-   of exactly what arrived.
-2. **Clean into Silver.** Fix the spacing and capitalisation, turn the date
-   text into a real date, remove repeat signups, and look up each signup's
-   campaign. Anything too broken to trust goes to a *rejected* table with a
-   note saying why — it is never silently deleted.
-3. **Count into Gold.** Three reporting tables: total signups, signups per
-   country, signups per campaign.
+**The pipeline.** Three steps: copy the raw files, clean them up, count them
+up. See [How it works](#how-it-works) for the detail.
 
 1,000 rows arrive. 840 come out clean, 160 are rejected, and **1,000 = 840 + 160,
 always**. That is the whole point. Keeping rejects with a reason turns "where
@@ -157,19 +149,35 @@ entirely inside the platform.
 
 ## How it works
 
+### The three steps
+
+**Step 1 — Copy them as-is.** We don't touch anything yet. We just park the
+raw files in "Bronze" so there's always a copy of exactly what arrived. If
+the pipeline breaks tomorrow, we can go back and see what came in.
+
+**Step 2 — Clean it up.** Now we fix the data:
+
+- Chop off the extra spaces around names and emails
+- Make "JOHN" and "john" look the same
+- Turn the date text into a real date
+- Delete people who signed up twice (keep the first one)
+- Look up each signup's campaign name
+
+And the important bit: if a row is too broken to trust, we don't throw it
+away. We put it in a separate "rejected" table with a note saying why — bad
+email, missing date, unknown campaign, duplicate. So nothing disappears.
+
+**Step 3 — Count things up.** We make the three reporting tables:
+
+- How many signups in total
+- How many signups per country
+- How many signups per campaign
+
 ```text
 data/customers.csv  ──▶  Bronze  ──▶  Silver   ──▶  Gold
 data/campaigns.csv  ──▶          ──▶  + rejects
      (1,000 rows)                     (840 + 160)
 ```
-
-* **Extract** reads the two CSV files into Bronze tables, storing every
-  value as text exactly as it arrived.
-* **Transform** cleans and standardises the data, de-duplicates it, rejects
-  what cannot be trusted, joins the campaign dimension and writes the
-  result to Silver. Nothing is dropped silently: every rejected row lands
-  in a rejection table with a reason.
-* **Load** builds three Gold tables used for reporting.
 
 ## Architecture
 
