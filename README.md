@@ -7,7 +7,51 @@ testing.
 
 ---
 
-## What this project is for
+## The whole project in plain English
+
+**The problem.** Every morning two systems export their data: the CRM
+exports who signed up, the campaign manager exports the campaigns. Neither
+export is trustworthy on its own. Joined carelessly, you get signups
+attributed to campaigns that don't exist, the same person counted twice, and
+dates that quietly turn into blanks. Every number the marketing team reports
+on inherits those errors.
+
+**The pipeline — three steps.**
+
+1. **Copy the raw files into Bronze**, untouched, so there is always a record
+   of exactly what arrived.
+2. **Clean into Silver.** Fix the spacing and capitalisation, turn the date
+   text into a real date, remove repeat signups, and look up each signup's
+   campaign. Anything too broken to trust goes to a *rejected* table with a
+   note saying why — it is never silently deleted.
+3. **Count into Gold.** Three reporting tables: total signups, signups per
+   country, signups per campaign.
+
+1,000 rows arrive. 840 come out clean, 160 are rejected, and **1,000 = 840 + 160,
+always**. That is the whole point. Keeping rejects with a reason turns "where
+did my data go?" from a question into subtraction.
+
+**The testing.** It answers one question: *are the numbers right?* The
+expected answers are worked out **twice** — once by the pipeline in Spark, and
+once separately in plain Python straight from the source CSV. Two independent
+answers to the same question, so if they ever disagree, a test fails.
+Comparing the pipeline against itself would pass even if the pipeline were
+completely broken.
+
+Twelve of the tests go further and break the data on purpose, to prove the
+checks really do fail when something is wrong.
+
+| | |
+|---|---|
+| **Source** | 2 CSV files, 1,000 + 10 rows, 255 deliberate defects |
+| **Output** | 8 Delta tables across Bronze / Silver / Gold |
+| **Runs** | Daily at 06:00 UTC as a 3-task Databricks workflow |
+| **Guarantee** | 1,000 source rows reconcile to 840 clean + 160 rejected |
+| **Proof** | 40 tests passing, including 12 that check the checks |
+
+---
+
+## The business behind it
 
 A marketing organisation runs ten campaigns across ten channels and tracks
 every customer registration against them. Two systems own that data:
@@ -15,18 +59,11 @@ every customer registration against them. Two systems own that data:
 * the **CRM** exports the registrations,
 * the **campaign manager** exports the campaign definitions.
 
-Neither export is fit for reporting on its own. Joined naively they produce
-registrations attributed to campaigns that do not exist, duplicate customers
-counted twice, and dates that quietly become nulls. Every figure the
-organisation reports on — registrations by country, registrations by campaign,
-budget by channel — inherits those errors.
-
 This project delivers the missing piece: a **scheduled pipeline** that ingests
 both exports, cleans and validates them against a written set of rules, and
-publishes three reporting tables on Databricks. Anything that cannot be
-trusted is quarantined **with a reason** rather than dropped. A test suite
-runs as part of the same job, so a run that would corrupt the numbers fails
-loudly instead of publishing.
+publishes three reporting tables on Databricks. A test suite runs as part of
+the same job, so a run that would corrupt the numbers fails loudly instead of
+publishing.
 
 ### Who uses the output
 
@@ -405,6 +442,10 @@ Or use the **Catalog** sidebar in the workspace to browse them, or
 6. Click **Validate** and then **Create**.
 
 ## The test suite
+
+40 automated checks in two groups. **28 functional** tests confirm the output
+is correct. **12 negative** tests deliberately break the data and confirm the
+checks notice.
 
 ### The 15 test groups
 
