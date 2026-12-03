@@ -1,0 +1,16 @@
+# Local development dependencies.
+#
+# On Databricks these are already part of the runtime, so nothing needs to
+# be installed there.
+
+# Spark, the engine that runs the pipeline. 3.5.x is the version that
+# matches the Databricks runtime used for this project.
+pyspark==3.5.1
+
+# Delta Lake, the table format used for the Bronze, Silver and Gold tables.
+# Locally this pulls in the Delta JARs the first time a session is created.
+delta-spark==3.2.0
+
+# The test framework and the HTML report plugin.
+pytest==8.3.4
+pytest-html==4.1.1

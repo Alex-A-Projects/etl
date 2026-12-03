@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local Spark and Delta state created by running the pipeline or the tests
+.spark-warehouse/
+.metastore/
+derby.log
+metastore_db/
+lakehouse/
+
+# Generated test reports. The report committed in reports/ is kept on
+# purpose so it can be seen without running anything.
+reports/*.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store

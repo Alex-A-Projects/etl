@@ -1,0 +1,1001 @@
+customer_id,first_name,last_name,email,country,registration_date,campaign_id
+CUST-00001,Andrew,Flores,andrew.flores4614@post.com,United Kingdom,2024-08-16,CAMP-008
+CUST-00002,Jessica,Robinson,jessica.robinson4114@mail.com,Netherlands,2024-05-04,CAMP-010
+CUST-00003,Anthony,Hill,anthony.hill8499@inbox.com,Germany,2024-11-05,CAMP-007
+CUST-00004,Michelle,Jones,michelle.jones1279@mail.com,Mexico,2024-03-20,CAMP-008
+CUST-00005,Jessica,Robinson,jessica.robinson488@inbox.com,Netherlands,2023-12-04,CAMP-001
+CUST-00006,Joshua,Gonzalez,joshua.gonzalez7974@webmail.com,Australia,2024-03-14,CAMP-007
+CUST-00007,Daniel,Moore,daniel.moore9533@mail.com,Germany,2023-09-24,CAMP-003
+CUST-00008,Lisa,Ramirez,lisa.ramirez2083@inbox.com,Japan,2023-03-07,CAMP-005
+CUST-00009,Ashley,Lopez,ashley.lopez6714@post.com,Spain,2023-02-22,CAMP-001
+CUST-00010,Joseph,Thomas,joseph.thomas6893@post.com,Brazil,2023-06-02,CAMP-004
+CUST-00011,Matthew,Wilson,matthew.wilson6972@inbox.com,United States,2024-08-17,CAMP-004
+CUST-00012,Patricia,Lewis,patricia.lewis348@post.com,Spain,2024-06-09,CAMP-004
+CUST-00013,Patricia,Davis,patricia.davis277@mail.com,Australia,2023-04-21,CAMP-007
+CUST-00014,Kimberly,Lopez,kimberly.lopez6892@post.com,Mexico,2023-09-27,CAMP-007
+CUST-00015,Ashley,Miller,ashley.miller6373@inbox.com,United Kingdom,2023-01-21,CAMP-004
+CUST-00016,Kenneth,Moore,kenneth.moore8344@webmail.com,United Kingdom,2024-06-04,CAMP-002
+CUST-00017,Paul,Wilson,paul.wilson4352@inbox.com,Canada,2024-09-12,CAMP-010
+CUST-00018,Daniel,Robinson,daniel.robinson3935@post.com,Mexico,2023-05-25,CAMP-004
+CUST-00019,Barbara,Davis,barbara.davis612@webmail.com,United Kingdom,2023-05-18,CAMP-001
+CUST-00020,Emily,Allen,emily.allen4901@inbox.com,Brazil,2024-01-26,CAMP-007
+CUST-00021,Susan,Jackson,susan.jackson8463@webmail.com,Japan,2023-05-30,CAMP-008
+CUST-00022,Joshua,Robinson,joshua.robinson984@inbox.com,India,2023-09-15,CAMP-001
+CUST-00023,Sarah,Harris,sarah.harris9091@webmail.com,Australia,2023-09-27,CAMP-002
+CUST-00024,Joshua,Jackson,joshua.jackson235@inbox.com,United States,2024-01-27,CAMP-007
+CUST-00025,Paul,Martin,paul.martin2746@inbox.com,Canada,2024-05-09,CAMP-009
+CUST-00026,Joseph,Moore,joseph.moore3278@post.com,France,2024-05-12,CAMP-010
+CUST-00027,Joseph,Wright,joseph.wright7815@webmail.com,Australia,2023-09-04,CAMP-002
+CUST-00028,Thomas,Hernandez,thomas.hernandez4596@inbox.com,Mexico,2023-11-25,CAMP-009
+CUST-00029,Anthony,Wright,anthony.wright405@mail.com,Canada,2023-09-24,CAMP-001
+CUST-00030,Michael,Torres,michael.torres6090@webmail.com,India,2023-04-05,CAMP-003
+CUST-00031,James,Robinson,james.robinson9390@post.com,United Kingdom,2024-06-08,CAMP-004
+CUST-00032,Joseph,Anderson,joseph.anderson6376@post.com,Brazil,2024-06-08,CAMP-001
+CUST-00033,Susan,Garcia,susan.garcia6340@post.com,France,2024-08-03,CAMP-007
+CUST-00034,Ashley,Flores,ashley.flores9264@post.com,Spain,2024-12-23,CAMP-005
+CUST-00035,Donald,Lee,donald.lee1129@mail.com,Netherlands,2023-11-20,CAMP-005
+CUST-00036,Donald,Moore,donald.moore3031@inbox.com,Japan,2024-11-25,CAMP-008
+CUST-00037,Betty,Johnson,betty.johnson3425@post.com,Germany,2023-11-22,CAMP-007
+CUST-00038,Daniel,Walker,daniel.walker3964@inbox.com,Canada,2024-02-28,CAMP-010
+CUST-00039,Mark,White,mark.white5672@mail.com,Australia,2024-05-17,CAMP-010
+CUST-00040,Barbara,Thomas,barbara.thomas6746@mail.com,Brazil,2023-09-05,CAMP-001
+CUST-00041,Andrew,Wilson,andrew.wilson9129@webmail.com,United Kingdom,2023-09-11,CAMP-010
+CUST-00042,Kenneth,Jones,kenneth.jones1784@webmail.com,Australia,2023-05-01,CAMP-002
+CUST-00043,James,Moore,james.moore634@inbox.com,United Kingdom,2024-12-05,CAMP-001
+CUST-00044,David,Rodriguez,david.rodriguez6964@webmail.com,Mexico,2023-03-20,CAMP-004
+CUST-00045,Mark,Allen,mark.allen5917@inbox.com,India,2023-02-06,CAMP-010
+CUST-00046,Paul,Clark,paul.clark2191@post.com,Germany,2024-09-21,CAMP-004
+CUST-00047,Matthew,Walker,matthew.walker725@webmail.com,Germany,2023-04-22,CAMP-006
+CUST-00048,Donald,Gonzalez,donald.gonzalez7683@mail.com,Netherlands,2023-09-29,CAMP-006
+CUST-00049,Nancy,Brown,nancy.brown4713@inbox.com,Australia,2023-06-13,CAMP-007
+CUST-00050,Steven,Lewis,steven.lewis9024@inbox.com,Brazil,2024-07-23,CAMP-003
+CUST-00051,Matthew,Garcia,matthew.garcia3114@post.com,Germany,2023-11-25,CAMP-005
+CUST-00052,Sandra,Robinson,sandra.robinson406@post.com,United States,2023-03-07,CAMP-005
+CUST-00053,Emily,Allen,emily.allen4080@mail.com,Mexico,2023-12-12,CAMP-001
+CUST-00054,Mary,Brown,mary.brown5598@mail.com,India,2024-01-21,CAMP-009
+CUST-00055,Anthony,Davis,anthony.davis9152@inbox.com,Mexico,2024-06-05,CAMP-003
+CUST-00056,Andrew,Scott,andrew.scott6051@mail.com,Mexico,2024-04-23,CAMP-005
+CUST-00057,Steven,Allen,steven.allen1409@webmail.com,Germany,2023-07-05,CAMP-005
+CUST-00058,Patricia,Jackson,patricia.jackson8620@post.com,United Kingdom,2024-09-07,CAMP-003
+CUST-00059,Jessica,Thompson,jessica.thompson7857@webmail.com,India,2024-02-15,CAMP-005
+CUST-00060,Jessica,Lee,jessica.lee2943@mail.com,India,2023-07-30,CAMP-007
+CUST-00061,Anthony,Nguyen,anthony.nguyen3892@inbox.com,Brazil,2024-04-26,CAMP-009
+CUST-00062,Daniel,Williams,daniel.williams8649@webmail.com,India,2023-04-30,CAMP-004
+CUST-00063,Robert,Thomas,robert.thomas3984@inbox.com,Canada,2023-03-16,CAMP-001
+CUST-00064,Patricia,Johnson,patricia.johnson6295@mail.com,Australia,2024-03-23,CAMP-007
+CUST-00065,Sandra,Lee,sandra.lee6041@webmail.com,Japan,2023-02-10,CAMP-009
+CUST-00066,Thomas,Davis,thomas.davis6148@inbox.com,Netherlands,2024-12-25,CAMP-008
+CUST-00067,Anthony,Lee,anthony.lee7068@inbox.com,Canada,2023-05-11,CAMP-004
+CUST-00068,Donald,Smith,donald.smith7543@inbox.com,Germany,2023-10-20,CAMP-002
+CUST-00069,Paul,Hernandez,paul.hernandez4458@mail.com,Mexico,2024-08-27,CAMP-005
+CUST-00070,Barbara,Perez,barbara.perez5567@mail.com,United States,2023-12-28,CAMP-004
+CUST-00071,Susan,Young,susan.young5127@post.com,United States,2024-04-15,CAMP-002
+CUST-00072,Sarah,Wright,sarah.wright5909@inbox.com,Brazil,2023-11-18,CAMP-009
+CUST-00073,Anthony,Lopez,anthony.lopez7159@mail.com,Netherlands,2024-08-15,CAMP-001
+CUST-00074,Joshua,Lee,joshua.lee2533@mail.com,Australia,2023-04-20,CAMP-005
+CUST-00075,James,Jackson,james.jackson9684@webmail.com,Germany,2024-01-06,CAMP-003
+CUST-00076,Karen,Anderson,karen.anderson1807@mail.com,United Kingdom,2023-11-26,CAMP-008
+CUST-00077,Mary,Hernandez,mary.hernandez9941@inbox.com,Netherlands,2023-05-23,CAMP-006
+CUST-00078,Richard,Williams,richard.williams1995@post.com,Spain,2023-01-19,CAMP-006
+CUST-00079,Anthony,Rodriguez,anthony.rodriguez6088@inbox.com,India,2023-07-06,CAMP-009
+CUST-00080,Mark,Martin,mark.martin2758@post.com,Brazil,2024-02-29,CAMP-010
+CUST-00081,John,Ramirez,john.ramirez6289@mail.com,Netherlands,2024-01-16,CAMP-002
+CUST-00082,Daniel,Clark,daniel.clark1046@webmail.com,Netherlands,2023-01-26,CAMP-008
+CUST-00083,Elizabeth,Williams,elizabeth.williams5362@inbox.com,Canada,2024-08-10,CAMP-002
+CUST-00084,Jessica,Gonzalez,jessica.gonzalez7681@inbox.com,Spain,2024-02-24,CAMP-006
+CUST-00085,Donna,King,donna.king3957@webmail.com,France,2023-04-22,CAMP-008
+CUST-00086,Anthony,Lee,anthony.lee8081@inbox.com,India,2023-06-29,CAMP-009
+CUST-00087,Jennifer,Walker,jennifer.walker6878@mail.com,Netherlands,2024-04-24,CAMP-001
+CUST-00088,Barbara,Sanchez,barbara.sanchez8420@post.com,France,2024-02-13,CAMP-002
+CUST-00089,Thomas,Smith,thomas.smith9521@inbox.com,Canada,2023-05-13,CAMP-006
+CUST-00090,Charles,Perez,charles.perez5468@webmail.com,Mexico,2023-10-02,CAMP-001
+CUST-00091,Karen,Moore,karen.moore5837@webmail.com,United Kingdom,2024-06-20,CAMP-002
+CUST-00092,Matthew,Thompson,matthew.thompson1464@webmail.com,Mexico,2023-10-04,CAMP-007
+CUST-00093,Matthew,Williams,matthew.williams6582@mail.com,United States,2024-03-01,CAMP-005
+CUST-00094,Steven,Lee,steven.lee1951@webmail.com,Mexico,2024-09-29,CAMP-002
+CUST-00095,Kenneth,Wright,kenneth.wright478@post.com,Netherlands,2023-04-21,CAMP-010
+CUST-00096,Kimberly,Wilson,kimberly.wilson6764@mail.com,Japan,2023-08-31,CAMP-010
+CUST-00097,Joshua,Sanchez,joshua.sanchez3419@webmail.com,Spain,2023-05-19,CAMP-006
+CUST-00098,Daniel,King,daniel.king2648@inbox.com,Japan,2024-02-12,CAMP-010
+CUST-00099,Susan,Martin,susan.martin4234@mail.com,United States,2023-09-22,CAMP-004
+CUST-00100,Jennifer,Thompson,jennifer.thompson8771@mail.com,France,2024-02-06,CAMP-007
+CUST-00101,Paul,Miller,paul.miller4970@post.com,Spain,2023-09-23,CAMP-008
+CUST-00102,Jessica,King,jessica.king7552@inbox.com,Mexico,2023-08-21,CAMP-010
+CUST-00103,Paul,Nguyen,paul.nguyen4048@webmail.com,United Kingdom,2023-03-18,CAMP-009
+CUST-00104,Jessica,Ramirez,jessica.ramirez9410@webmail.com,Mexico,2024-11-27,CAMP-009
+CUST-00105,Joseph,Thompson,joseph.thompson9538@post.com,Canada,2023-10-21,CAMP-003
+CUST-00106,Steven,Gonzalez,steven.gonzalez4835@post.com,United States,2024-06-27,CAMP-004
+CUST-00107,Donald,Martinez,donald.martinez8254@mail.com,Brazil,2024-11-28,CAMP-006
+CUST-00108,Joseph,Clark,joseph.clark7684@mail.com,United States,2023-05-09,CAMP-005
+CUST-00109,Susan,Lee,susan.lee7177@webmail.com,United States,2023-06-18,CAMP-009
+CUST-00110,Betty,Young,betty.young2361@inbox.com,Netherlands,2023-12-05,CAMP-004
+CUST-00111,Paul,Smith,paul.smith3249@mail.com,India,2024-08-02,CAMP-004
+CUST-00112,Patricia,Anderson,patricia.anderson7540@mail.com,India,2023-05-12,CAMP-009
+CUST-00113,Charles,Harris,charles.harris6927@mail.com,Netherlands,2024-08-19,CAMP-002
+CUST-00114,Joseph,Robinson,joseph.robinson2244@mail.com,Canada,2023-09-04,CAMP-010
+CUST-00115,Margaret,Jackson,margaret.jackson8432@inbox.com,Australia,2023-07-13,CAMP-004
+CUST-00116,Charles,Gonzalez,charles.gonzalez229@mail.com,France,2024-10-12,CAMP-001
+CUST-00117,Kimberly,Lewis,kimberly.lewis4966@mail.com,Australia,2023-10-25,CAMP-008
+CUST-00118,Steven,Scott,steven.scott7309@inbox.com,Japan,2023-07-18,CAMP-008
+CUST-00119,William,Nguyen,william.nguyen1513@inbox.com,Netherlands,2023-04-21,CAMP-003
+CUST-00120,Mary,Young,mary.young6175@webmail.com,Brazil,2024-08-26,CAMP-001
+CUST-00121,Susan,Sanchez,susan.sanchez4371@mail.com,Canada,2023-08-18,CAMP-003
+CUST-00122,Mark,Taylor,mark.taylor111@post.com,Spain,2023-05-24,CAMP-008
+CUST-00123,Karen,Young,karen.young4079@inbox.com,Canada,2023-09-11,CAMP-008
+CUST-00124,Mark,Harris,mark.harris6873@post.com,Spain,2023-09-05,CAMP-003
+CUST-00125,Steven,Nguyen,steven.nguyen984@inbox.com,India,2024-12-30,CAMP-010
+CUST-00126,Jessica,Miller,jessica.miller3631@webmail.com,United Kingdom,2024-03-13,CAMP-007
+CUST-00127,Lisa,Lopez,lisa.lopez4788@inbox.com,Brazil,2024-09-12,CAMP-005
+CUST-00128,Joseph,Clark,joseph.clark2467@post.com,France,2024-05-19,CAMP-004
+CUST-00129,Richard,Rodriguez,richard.rodriguez7091@webmail.com,Australia,2024-07-16,CAMP-004
+CUST-00130,Robert,Martin,robert.martin1378@inbox.com,United Kingdom,2023-04-10,CAMP-009
+CUST-00131,Robert,Allen,robert.allen1263@webmail.com,Australia,2023-12-12,CAMP-004
+CUST-00132,Mary,Walker,mary.walker7126@inbox.com,India,2023-01-29,CAMP-006
+CUST-00133,Jessica,Wright,jessica.wright1414@post.com,Canada,2024-10-24,CAMP-008
+CUST-00134,Anthony,Williams,anthony.williams5047@mail.com,Germany,2024-03-06,CAMP-005
+CUST-00135,Joseph,Moore,joseph.moore4925@webmail.com,Mexico,2024-12-14,CAMP-008
+CUST-00136,Joseph,Rodriguez,joseph.rodriguez7@mail.com,Netherlands,2024-07-25,CAMP-004
+CUST-00137,Michelle,Young,michelle.young8262@inbox.com,Brazil,2024-07-13,CAMP-005
+CUST-00138,Anthony,Wright,anthony.wright8418@webmail.com,Netherlands,2023-09-19,CAMP-008
+CUST-00139,Barbara,Brown,barbara.brown4319@webmail.com,Netherlands,2023-05-20,CAMP-002
+CUST-00140,Barbara,White,barbara.white4039@post.com,Brazil,2024-12-07,CAMP-010
+CUST-00141,Sandra,Gonzalez,sandra.gonzalez9218@inbox.com,Spain,2024-06-13,CAMP-005
+CUST-00142,Nancy,Allen,nancy.allen6424@mail.com,Germany,2024-03-28,CAMP-006
+CUST-00143,Anthony,White,anthony.white6760@webmail.com,Japan,2024-07-16,CAMP-003
+CUST-00144,Jessica,Martin,jessica.martin2488@webmail.com,India,2023-09-02,CAMP-008
+CUST-00145,Thomas,Lopez,thomas.lopez1490@webmail.com,United States,2023-11-15,CAMP-009
+CUST-00146,William,Jones,william.jones4373@post.com,Brazil,2023-05-15,CAMP-003
+CUST-00147,Jennifer,Ramirez,jennifer.ramirez5629@inbox.com,France,2024-10-29,CAMP-001
+CUST-00148,John,Brown,john.brown7549@mail.com,United States,2024-11-19,CAMP-007
+CUST-00149,James,Hernandez,james.hernandez873@webmail.com,Japan,2023-10-05,CAMP-006
+CUST-00150,Charles,Jones,charles.jones537@post.com,Spain,2023-12-22,CAMP-009
+CUST-00151,David,Jackson,david.jackson2686@post.com,Australia,2023-06-16,CAMP-008
+CUST-00152,Nancy,Brown,nancy.brown9994@mail.com,Netherlands,2024-07-04,CAMP-008
+CUST-00153,Richard,Martinez,richard.martinez8604@mail.com,Australia,2024-08-18,CAMP-009
+CUST-00154,Joseph,Wilson,joseph.wilson4641@mail.com,United Kingdom,2023-07-14,CAMP-003
+CUST-00155,Matthew,Martinez,matthew.martinez9370@inbox.com,India,2023-02-17,CAMP-008
+CUST-00156,Robert,Anderson,robert.anderson4058@webmail.com,Australia,2024-06-13,CAMP-001
+CUST-00157,Joseph,Clark,joseph.clark813@post.com,Brazil,2023-11-03,CAMP-007
+CUST-00158,Mark,Davis,mark.davis1252@webmail.com,Australia,2023-04-09,CAMP-001
+CUST-00159,William,Lee,william.lee6327@post.com,Spain,2023-03-15,CAMP-002
+CUST-00160,Elizabeth,Taylor,elizabeth.taylor2820@webmail.com,Spain,2024-11-28,CAMP-001
+CUST-00161,Emily,Jones,emily.jones373@mail.com,France,2024-11-26,CAMP-004
+CUST-00162,Anthony,Martinez,anthony.martinez9762@webmail.com,India,2024-10-14,CAMP-006
+CUST-00163,Sarah,Taylor,sarah.taylor9978@mail.com,Germany,2024-07-04,CAMP-002
+CUST-00164,Ashley,Gonzalez,ashley.gonzalez7898@mail.com,Netherlands,2024-11-25,CAMP-010
+CUST-00165,Steven,Garcia,steven.garcia7723@mail.com,Mexico,2023-12-09,CAMP-009
+CUST-00166,Kimberly,Allen,kimberly.allen1467@webmail.com,United States,2023-01-01,CAMP-010
+CUST-00167,John,Hill,john.hill5385@post.com,France,2023-06-30,CAMP-005
+CUST-00168,Sarah,Flores,sarah.flores3435@inbox.com,Spain,2024-02-26,CAMP-001
+CUST-00169,Joshua,Brown,joshua.brown1431@webmail.com,Germany,2024-05-05,CAMP-002
+CUST-00170,Betty,Anderson,betty.anderson3276@webmail.com,India,2024-09-26,CAMP-007
+CUST-00171,Matthew,Hernandez,matthew.hernandez3449@webmail.com,India,2024-05-07,CAMP-001
+CUST-00172,Patricia,Martinez,patricia.martinez3989@mail.com,Canada,2024-11-04,CAMP-003
+CUST-00173,Jennifer,Williams,jennifer.williams4383@webmail.com,United Kingdom,2024-02-14,CAMP-003
+CUST-00174,Joseph,Lewis,joseph.lewis1884@post.com,Japan,2024-10-05,CAMP-006
+CUST-00175,Jessica,Young,jessica.young8888@webmail.com,Canada,2024-08-12,CAMP-002
+CUST-00176,Daniel,Smith,daniel.smith667@mail.com,India,2024-07-11,CAMP-008
+CUST-00177,James,Hill,james.hill2645@inbox.com,Spain,2024-09-07,CAMP-003
+CUST-00178,Michelle,Clark,michelle.clark8779@inbox.com,France,2023-08-09,CAMP-008
+CUST-00179,Steven,Jackson,steven.jackson2033@inbox.com,Mexico,2024-01-31,CAMP-004
+CUST-00180,Donald,Jackson,donald.jackson3736@inbox.com,Canada,2023-08-11,CAMP-008
+CUST-00181,Donald,Jones,donald.jones137@webmail.com,Japan,2023-04-14,CAMP-010
+CUST-00182,Elizabeth,Harris,elizabeth.harris8791@webmail.com,Netherlands,2024-09-14,CAMP-007
+CUST-00183,Paul,Young,paul.young4094@inbox.com,United States,2023-10-14,CAMP-009
+CUST-00184,Michael,Clark,michael.clark4543@post.com,Brazil,2023-01-14,CAMP-001
+CUST-00185,Mary,Brown,mary.brown5088@mail.com,Brazil,2024-07-20,CAMP-009
+CUST-00186,Daniel,Flores,daniel.flores2693@inbox.com,Australia,2023-03-01,CAMP-010
+CUST-00187,Charles,King,charles.king8375@inbox.com,Japan,2024-06-28,CAMP-003
+CUST-00188,Linda,Wilson,linda.wilson6144@mail.com,Mexico,2024-10-15,CAMP-005
+CUST-00189,Joshua,Taylor,joshua.taylor5330@inbox.com,Japan,2023-11-18,CAMP-010
+CUST-00190,Emily,Young,emily.young3191@inbox.com,Brazil,2024-03-12,CAMP-002
+CUST-00191,Paul,Clark,paul.clark4113@inbox.com,Canada,2024-04-21,CAMP-006
+CUST-00192,William,Garcia,william.garcia9922@inbox.com,India,2023-06-07,CAMP-001
+CUST-00193,Daniel,Lewis,daniel.lewis9566@post.com,Spain,2023-10-14,CAMP-003
+CUST-00194,Joshua,Scott,joshua.scott4964@webmail.com,Mexico,2023-09-10,CAMP-001
+CUST-00195,Anthony,Flores,anthony.flores223@inbox.com,Canada,2023-12-28,CAMP-003
+CUST-00196,Lisa,Perez,lisa.perez4846@post.com,Mexico,2024-11-12,CAMP-004
+CUST-00197,Mark,Williams,mark.williams6350@post.com,India,2023-12-10,CAMP-003
+CUST-00198,Susan,Brown,susan.brown6326@post.com,Japan,2023-04-25,CAMP-006
+CUST-00199,Lisa,Walker,lisa.walker3327@inbox.com,Australia,2023-07-06,CAMP-001
+CUST-00200,Mary,Harris,mary.harris9299@inbox.com,India,2024-02-22,CAMP-006
+CUST-00201,Lisa,Torres,lisa.torres2594@inbox.com,United States,2024-07-24,CAMP-004
+CUST-00202,Mark,Lopez,mark.lopez2486@mail.com,Germany,2023-11-11,CAMP-002
+CUST-00203,Barbara,Wright,barbara.wright8375@webmail.com,India,2023-07-21,CAMP-005
+CUST-00204,Margaret,Robinson,margaret.robinson5790@inbox.com,Germany,2024-07-29,CAMP-002
+CUST-00205,William,King,william.king1888@mail.com,Germany,2023-11-06,CAMP-010
+CUST-00206,Ashley,Moore,ashley.moore9847@mail.com,Mexico,2023-04-12,CAMP-006
+CUST-00207,William,Lopez,william.lopez1896@inbox.com,India,2024-12-26,CAMP-003
+CUST-00208,Andrew,Moore,andrew.moore4743@inbox.com,Netherlands,2024-01-09,CAMP-008
+CUST-00209,Karen,Nguyen,karen.nguyen2637@mail.com,Japan,2023-08-08,CAMP-008
+CUST-00210,Mary,Lopez,mary.lopez2569@post.com,United Kingdom,2023-06-09,CAMP-005
+CUST-00211,Mary,Ramirez,mary.ramirez8791@post.com,United Kingdom,2024-07-21,CAMP-009
+CUST-00212,Matthew,Wilson,matthew.wilson6663@mail.com,Canada,2024-03-30,CAMP-001
+CUST-00213,Jessica,Martin,jessica.martin2704@webmail.com,United States,2024-10-12,CAMP-006
+CUST-00214,Kenneth,Wright,kenneth.wright6863@post.com,Netherlands,2024-06-22,CAMP-002
+CUST-00215,Kenneth,Harris,kenneth.harris5503@post.com,Netherlands,2023-08-28,CAMP-001
+CUST-00216,Matthew,Johnson,matthew.johnson1393@inbox.com,Australia,2023-10-04,CAMP-009
+CUST-00217,Kenneth,Perez,kenneth.perez2655@mail.com,Australia,2024-08-22,CAMP-003
+CUST-00218,William,Scott,william.scott4348@inbox.com,Japan,2023-03-05,CAMP-009
+CUST-00219,Mark,Martinez,mark.martinez4229@webmail.com,Mexico,2023-06-28,CAMP-003
+CUST-00220,Anthony,Allen,anthony.allen9514@webmail.com,Spain,2024-05-12,CAMP-002
+CUST-00221,John,Wilson,john.wilson4794@inbox.com,United Kingdom,2023-08-29,CAMP-010
+CUST-00222,Sarah,King,sarah.king8771@mail.com,India,2023-09-07,CAMP-007
+CUST-00223,Matthew,Garcia,matthew.garcia8450@post.com,United States,2024-03-01,CAMP-001
+CUST-00224,Margaret,Lopez,margaret.lopez859@mail.com,United Kingdom,2023-12-27,CAMP-003
+CUST-00225,Joseph,Martin,joseph.martin5712@webmail.com,France,2023-01-29,CAMP-008
+CUST-00226,Sandra,Walker,sandra.walker4027@post.com,Canada,2023-06-27,CAMP-001
+CUST-00227,Andrew,Harris,andrew.harris9744@inbox.com,Australia,2024-02-02,CAMP-002
+CUST-00228,Richard,Clark,richard.clark8650@webmail.com,Australia,2023-10-01,CAMP-003
+CUST-00229,Robert,Wright,robert.wright6107@mail.com,France,2023-07-05,CAMP-008
+CUST-00230,Susan,Wright,susan.wright6559@post.com,Canada,2023-11-22,CAMP-003
+CUST-00231,Thomas,Rodriguez,thomas.rodriguez8521@post.com,Germany,2023-06-14,CAMP-006
+CUST-00232,Susan,Jones,susan.jones4966@post.com,Spain,2023-02-23,CAMP-009
+CUST-00233,Matthew,Davis,matthew.davis5853@webmail.com,France,2023-10-08,CAMP-002
+CUST-00234,Barbara,Hill,barbara.hill3386@webmail.com,Japan,2023-03-13,CAMP-004
+CUST-00235,Andrew,Davis,andrew.davis373@mail.com,Germany,2023-04-11,CAMP-008
+CUST-00236,Andrew,Scott,andrew.scott4338@inbox.com,Mexico,2024-02-23,CAMP-009
+CUST-00237,Susan,Moore,susan.moore2901@webmail.com,United States,2023-03-20,CAMP-004
+CUST-00238,Emily,Young,emily.young9138@mail.com,Netherlands,2023-12-21,CAMP-005
+CUST-00239,Thomas,Johnson,thomas.johnson7823@post.com,Brazil,2024-07-26,CAMP-009
+CUST-00240,Kenneth,Lopez,kenneth.lopez9678@mail.com,Spain,2024-04-24,CAMP-008
+CUST-00241,Matthew,Rodriguez,matthew.rodriguez3442@mail.com,Brazil,2023-06-11,CAMP-009
+CUST-00242,Nancy,Williams,nancy.williams554@webmail.com,Japan,2023-11-11,CAMP-001
+CUST-00243,Barbara,Torres,barbara.torres5813@post.com,France,2023-01-23,CAMP-001
+CUST-00244,Mark,Wilson,mark.wilson5601@mail.com,Australia,2024-04-28,CAMP-009
+CUST-00245,Robert,Johnson,robert.johnson4774@mail.com,United Kingdom,2023-11-14,CAMP-009
+CUST-00246,Michael,Ramirez,michael.ramirez3744@post.com,United Kingdom,2023-03-31,CAMP-009
+CUST-00247,Joshua,Miller,joshua.miller8760@post.com,Canada,2024-01-15,CAMP-002
+CUST-00248,Steven,Lopez,steven.lopez1162@mail.com,United Kingdom,2024-08-30,CAMP-005
+CUST-00249,Kenneth,Perez,kenneth.perez2832@webmail.com,India,2024-03-19,CAMP-002
+CUST-00250,William,Nguyen,william.nguyen8443@mail.com,Japan,2024-08-26,CAMP-009
+CUST-00251,Betty,Smith,betty.smith5961@inbox.com,India,2023-04-20,CAMP-004
+CUST-00252,Richard,Walker,richard.walker3541@webmail.com,Japan,2024-12-31,CAMP-005
+CUST-00253,Andrew,Garcia,andrew.garcia2782@mail.com,India,2023-05-27,CAMP-001
+CUST-00254,John,Harris,john.harris2659@post.com,Brazil,2024-01-17,CAMP-010
+CUST-00255,Anthony,Miller,anthony.miller4927@mail.com,United States,2023-10-02,CAMP-008
+CUST-00256,Paul,Smith,paul.smith2234@mail.com,Mexico,2023-02-05,CAMP-008
+CUST-00257,Andrew,Gonzalez,andrew.gonzalez8285@post.com,Mexico,2024-11-17,CAMP-002
+CUST-00258,Linda,Thomas,linda.thomas3058@post.com,Brazil,2023-04-11,CAMP-007
+CUST-00259,Jennifer,Johnson,jennifer.johnson6219@mail.com,Spain,2023-10-26,CAMP-010
+CUST-00260,Michelle,Perez,michelle.perez1345@post.com,Netherlands,2024-05-14,CAMP-005
+CUST-00261,Nancy,Walker,nancy.walker6588@inbox.com,United Kingdom,2023-10-23,CAMP-005
+CUST-00262,Ashley,Johnson,ashley.johnson9383@post.com,Germany,2024-03-03,CAMP-005
+CUST-00263,Steven,Gonzalez,steven.gonzalez9743@mail.com,India,2023-04-26,CAMP-001
+CUST-00264,Linda,Moore,linda.moore7003@mail.com,France,2024-04-07,CAMP-008
+CUST-00265,Barbara,Jones,barbara.jones7437@post.com,Germany,2023-02-17,CAMP-005
+CUST-00266,Nancy,Allen,nancy.allen482@inbox.com,France,2023-10-03,CAMP-005
+CUST-00267,Karen,Ramirez,karen.ramirez1389@webmail.com,Spain,2023-06-04,CAMP-008
+CUST-00268,Matthew,Ramirez,matthew.ramirez9333@webmail.com,Brazil,2024-03-01,CAMP-002
+CUST-00269,Barbara,Robinson,barbara.robinson5927@mail.com,Mexico,2023-03-03,CAMP-003
+CUST-00270,James,Robinson,james.robinson8843@mail.com,United States,2024-05-27,CAMP-001
+CUST-00271,Nancy,White,nancy.white354@inbox.com,Japan,2023-01-03,CAMP-006
+CUST-00272,Karen,Walker,karen.walker9846@mail.com,France,2024-05-22,CAMP-003
+CUST-00273,Margaret,Perez,margaret.perez7555@mail.com,Mexico,2024-12-13,CAMP-004
+CUST-00274,Linda,Nguyen,linda.nguyen7983@webmail.com,Netherlands,2023-06-01,CAMP-007
+CUST-00275,Susan,Davis,susan.davis8463@inbox.com,Germany,2024-11-03,CAMP-008
+CUST-00276,Patricia,Hernandez,patricia.hernandez5121@inbox.com,Germany,2023-09-10,CAMP-005
+CUST-00277,Sandra,Gonzalez,sandra.gonzalez4812@post.com,Netherlands,2024-01-06,CAMP-010
+CUST-00278,Jennifer,Davis,jennifer.davis5105@mail.com,Spain,2023-07-11,CAMP-006
+CUST-00279,William,King,william.king3444@inbox.com,India,2024-07-30,CAMP-009
+CUST-00280,Robert,Miller,robert.miller3680@mail.com,Netherlands,2023-12-10,CAMP-006
+CUST-00281,Joshua,Lewis,joshua.lewis8222@inbox.com,Canada,2024-01-29,CAMP-002
+CUST-00282,Barbara,Lewis,barbara.lewis4120@mail.com,United States,2024-02-18,CAMP-008
+CUST-00283,Karen,Hill,karen.hill6092@inbox.com,Japan,2023-10-19,CAMP-001
+CUST-00284,Margaret,Martinez,margaret.martinez7395@inbox.com,Brazil,2024-04-12,CAMP-008
+CUST-00285,Emily,Perez,emily.perez50@webmail.com,United Kingdom,2024-09-04,CAMP-007
+CUST-00286,Thomas,Taylor,thomas.taylor5119@post.com,Netherlands,2023-11-01,CAMP-002
+CUST-00287,Charles,Thompson,charles.thompson9765@post.com,Brazil,2024-10-07,CAMP-001
+CUST-00288,Mark,Lopez,mark.lopez7958@post.com,Netherlands,2023-11-29,CAMP-004
+CUST-00289,Betty,Davis,betty.davis5803@webmail.com,United Kingdom,2024-01-26,CAMP-008
+CUST-00290,Joshua,Scott,joshua.scott1736@post.com,Japan,2023-07-25,CAMP-003
+CUST-00291,Robert,Johnson,robert.johnson9580@inbox.com,United States,2023-07-26,CAMP-008
+CUST-00292,John,Miller,john.miller6689@post.com,Mexico,2024-07-01,CAMP-008
+CUST-00293,Sarah,Torres,sarah.torres8853@webmail.com,Canada,2023-06-15,CAMP-009
+CUST-00294,Patricia,Smith,patricia.smith8364@inbox.com,Japan,2024-03-03,CAMP-008
+CUST-00295,Kimberly,Hernandez,kimberly.hernandez9909@post.com,Germany,2023-02-18,CAMP-003
+CUST-00296,Joshua,Hill,joshua.hill1988@post.com,Mexico,2024-03-20,CAMP-005
+CUST-00297,Anthony,Flores,anthony.flores8108@post.com,France,2024-04-10,CAMP-004
+CUST-00298,Donna,Torres,donna.torres8780@post.com,Mexico,2023-11-10,CAMP-009
+CUST-00299,Donna,Lee,donna.lee2427@inbox.com,Brazil,2024-10-29,CAMP-006
+CUST-00300,Jennifer,Ramirez,jennifer.ramirez8368@post.com,Brazil,2023-08-25,CAMP-009
+CUST-00301,Andrew,Martin,andrew.martin317@mail.com,Spain,2023-02-27,CAMP-003
+CUST-00302,Donna,Torres,donna.torres4871@post.com,Japan,2024-03-31,CAMP-005
+CUST-00303,Mary,Wilson,mary.wilson4198@post.com,Australia,2024-12-14,CAMP-007
+CUST-00304,Barbara,Davis,barbara.davis715@inbox.com,Spain,2024-08-07,CAMP-001
+CUST-00305,Jessica,Martinez,jessica.martinez5460@webmail.com,Netherlands,2024-11-23,CAMP-005
+CUST-00306,Daniel,Lopez,daniel.lopez6591@webmail.com,Spain,2024-03-21,CAMP-001
+CUST-00307,Jessica,Moore,jessica.moore7552@mail.com,France,2023-11-29,CAMP-002
+CUST-00308,Susan,Miller,susan.miller2214@post.com,Mexico,2024-02-04,CAMP-010
+CUST-00309,Thomas,King,thomas.king8743@mail.com,India,2023-11-23,CAMP-009
+CUST-00310,Donald,Garcia,donald.garcia7027@webmail.com,Germany,2023-02-20,CAMP-001
+CUST-00311,Jessica,White,jessica.white8055@inbox.com,Australia,2023-01-23,CAMP-010
+CUST-00312,Charles,Miller,charles.miller4475@inbox.com,United Kingdom,2024-09-04,CAMP-010
+CUST-00313,William,Garcia,william.garcia9971@inbox.com,Germany,2024-12-04,CAMP-004
+CUST-00314,Steven,Martin,steven.martin2846@post.com,Spain,2023-05-07,CAMP-010
+CUST-00315,Joseph,Lopez,joseph.lopez6033@inbox.com,Germany,2024-10-14,CAMP-009
+CUST-00316,Betty,Wilson,betty.wilson1759@mail.com,Canada,2024-07-19,CAMP-001
+CUST-00317,Sarah,Williams,sarah.williams9652@post.com,Germany,2023-09-26,CAMP-004
+CUST-00318,Nancy,Davis,nancy.davis5559@mail.com,Australia,2024-08-09,CAMP-008
+CUST-00319,John,Smith,john.smith3136@mail.com,Brazil,2023-03-27,CAMP-001
+CUST-00320,David,Thompson,david.thompson3610@inbox.com,Canada,2023-05-12,CAMP-004
+CUST-00321,Donald,Hill,donald.hill228@webmail.com,United States,2023-04-27,CAMP-004
+CUST-00322,Kimberly,Taylor,kimberly.taylor3363@webmail.com,United States,2023-12-17,CAMP-001
+CUST-00323,Joseph,Hill,joseph.hill6586@webmail.com,Spain,2023-10-08,CAMP-006
+CUST-00324,Michelle,Smith,michelle.smith7817@inbox.com,United Kingdom,2023-12-21,CAMP-008
+CUST-00325,Andrew,Flores,andrew.flores5438@mail.com,United States,2023-12-05,CAMP-005
+CUST-00326,Betty,Jones,betty.jones4489@mail.com,France,2023-07-14,CAMP-003
+CUST-00327,Barbara,Ramirez,barbara.ramirez4156@post.com,United States,2024-02-05,CAMP-002
+CUST-00328,Daniel,Clark,daniel.clark6121@inbox.com,Australia,2024-07-08,CAMP-008
+CUST-00329,James,Nguyen,james.nguyen1165@inbox.com,Australia,2024-11-07,CAMP-009
+CUST-00330,Ashley,Lopez,ashley.lopez7247@webmail.com,Germany,2024-07-03,CAMP-009
+CUST-00331,Donna,Torres,donna.torres5656@inbox.com,Canada,2024-11-25,CAMP-010
+CUST-00332,Donald,Thompson,donald.thompson2065@post.com,Spain,2023-10-12,CAMP-001
+CUST-00333,Emily,Taylor,emily.taylor4171@mail.com,Germany,2024-08-05,CAMP-005
+CUST-00334,Sandra,Walker,sandra.walker3639@webmail.com,Japan,2024-09-30,CAMP-009
+CUST-00335,Susan,Sanchez,susan.sanchez6768@webmail.com,Australia,2023-11-24,CAMP-003
+CUST-00336,Barbara,Thompson,barbara.thompson7592@post.com,Germany,2023-06-26,CAMP-006
+CUST-00337,Charles,Perez,charles.perez9146@inbox.com,Brazil,2023-07-01,CAMP-007
+CUST-00338,Barbara,Young,barbara.young1947@webmail.com,Australia,2024-08-26,CAMP-009
+CUST-00339,Patricia,Miller,patricia.miller6873@mail.com,France,2024-10-12,CAMP-006
+CUST-00340,Kenneth,Flores,kenneth.flores1771@mail.com,Mexico,2024-08-27,CAMP-008
+CUST-00341,Jessica,Anderson,jessica.anderson601@post.com,Spain,2023-03-03,CAMP-004
+CUST-00342,Steven,White,steven.white5446@inbox.com,United States,2024-12-12,CAMP-006
+CUST-00343,Joshua,Wilson,joshua.wilson808@post.com,Netherlands,2024-06-01,CAMP-005
+CUST-00344,Thomas,Smith,thomas.smith1125@webmail.com,Japan,2024-03-27,CAMP-007
+CUST-00345,Donald,Wright,donald.wright50@inbox.com,Australia,2024-12-03,CAMP-010
+CUST-00346,Robert,Ramirez,robert.ramirez5098@post.com,India,2024-04-23,CAMP-005
+CUST-00347,David,Williams,david.williams1230@webmail.com,Germany,2024-10-20,CAMP-007
+CUST-00348,James,Nguyen,james.nguyen4950@mail.com,Mexico,2024-01-07,CAMP-009
+CUST-00349,Emily,White,emily.white5144@inbox.com,Japan,2024-06-26,CAMP-001
+CUST-00350,Joshua,Wilson,joshua.wilson899@mail.com,Spain,2023-01-22,CAMP-007
+CUST-00351,Margaret,Martin,margaret.martin4279@inbox.com,India,2024-05-24,CAMP-001
+CUST-00352,Nancy,Miller,nancy.miller399@inbox.com,United States,2023-10-26,CAMP-006
+CUST-00353,John,Jackson,john.jackson4141@inbox.com,Mexico,2024-12-10,CAMP-007
+CUST-00354,Barbara,Sanchez,barbara.sanchez7330@webmail.com,Netherlands,2024-04-10,CAMP-006
+CUST-00355,Mark,White,mark.white9235@post.com,Japan,2023-06-12,CAMP-007
+CUST-00356,Matthew,Nguyen,matthew.nguyen2170@mail.com,Spain,2024-03-14,CAMP-009
+CUST-00357,Richard,Flores,richard.flores1571@webmail.com,Germany,2024-01-24,CAMP-006
+CUST-00358,Joseph,Taylor,joseph.taylor6430@inbox.com,France,2024-02-01,CAMP-009
+CUST-00359,Susan,Clark,susan.clark9170@inbox.com,Canada,2024-06-03,CAMP-006
+CUST-00360,Patricia,Miller,patricia.miller2140@mail.com,Mexico,2024-05-21,CAMP-008
+CUST-00361,Lisa,Young,lisa.young1997@post.com,Netherlands,2023-01-22,CAMP-009
+CUST-00362,Charles,Hill,charles.hill8971@inbox.com,Canada,2024-12-04,CAMP-006
+CUST-00363,Joseph,Lewis,joseph.lewis6236@webmail.com,Australia,2023-12-23,CAMP-004
+CUST-00364,John,Young,john.young1762@inbox.com,Japan,2023-08-24,CAMP-001
+CUST-00365,Joshua,Lee,joshua.lee6314@inbox.com,France,2024-01-16,CAMP-009
+CUST-00366,Mary,King,mary.king9622@post.com,Brazil,2024-08-04,CAMP-007
+CUST-00367,Margaret,Torres,margaret.torres2977@webmail.com,India,2024-11-11,CAMP-005
+CUST-00368,Mary,Harris,mary.harris8104@inbox.com,Japan,2023-03-11,CAMP-005
+CUST-00369,Kenneth,Gonzalez,kenneth.gonzalez492@mail.com,Spain,2024-03-11,CAMP-008
+CUST-00370,Michael,Wilson,michael.wilson9216@mail.com,Spain,2023-07-26,CAMP-009
+CUST-00371,Kimberly,Nguyen,kimberly.nguyen1729@inbox.com,Japan,2024-02-27,CAMP-006
+CUST-00372,Donald,Scott,donald.scott3283@mail.com,India,2024-04-18,CAMP-008
+CUST-00373,Andrew,Sanchez,andrew.sanchez9428@mail.com,Australia,2024-10-13,CAMP-005
+CUST-00374,Karen,Hill,karen.hill4144@mail.com,France,2023-10-20,CAMP-006
+CUST-00375,Sarah,Thompson,sarah.thompson9602@webmail.com,France,2023-04-02,CAMP-003
+CUST-00376,Donna,Allen,donna.allen5006@webmail.com,United States,2024-09-21,CAMP-001
+CUST-00377,Emily,Smith,emily.smith5272@mail.com,Japan,2024-02-19,CAMP-004
+CUST-00378,Donna,Lee,donna.lee9021@inbox.com,Spain,2024-11-22,CAMP-007
+CUST-00379,Michelle,Martinez,michelle.martinez849@post.com,Brazil,2023-04-15,CAMP-007
+CUST-00380,Lisa,Smith,lisa.smith3464@webmail.com,France,2024-09-14,CAMP-001
+CUST-00381,Richard,Ramirez,richard.ramirez9048@inbox.com,Germany,2023-12-01,CAMP-006
+CUST-00382,Joseph,Jackson,joseph.jackson1791@inbox.com,Germany,2023-06-12,CAMP-007
+CUST-00383,Daniel,Sanchez,daniel.sanchez5805@post.com,Canada,2024-03-28,CAMP-002
+CUST-00384,Sandra,Davis,sandra.davis8784@webmail.com,Australia,2023-06-13,CAMP-003
+CUST-00385,Jessica,Ramirez,jessica.ramirez973@inbox.com,Netherlands,2023-01-09,CAMP-005
+CUST-00386,Margaret,Walker,margaret.walker3958@mail.com,Australia,2024-11-21,CAMP-001
+CUST-00387,Emily,Jackson,emily.jackson1763@webmail.com,Mexico,2023-10-24,CAMP-005
+CUST-00388,David,Lewis,david.lewis5474@post.com,United States,2023-01-17,CAMP-001
+CUST-00389,Donald,Hill,donald.hill8196@mail.com,Brazil,2023-05-27,CAMP-009
+CUST-00390,Michelle,Nguyen,michelle.nguyen3696@webmail.com,United Kingdom,2024-07-02,CAMP-006
+CUST-00391,Betty,Nguyen,betty.nguyen1206@inbox.com,India,2023-03-11,CAMP-009
+CUST-00392,Karen,Harris,karen.harris1059@post.com,Canada,2023-05-26,CAMP-002
+CUST-00393,Nancy,Thomas,nancy.thomas765@webmail.com,Australia,2024-05-12,CAMP-001
+CUST-00394,Jennifer,Taylor,jennifer.taylor2585@post.com,United States,2023-01-08,CAMP-003
+CUST-00395,Joseph,Lewis,joseph.lewis9186@webmail.com,Japan,2024-10-21,CAMP-004
+CUST-00396,James,Martinez,james.martinez8278@inbox.com,France,2024-12-30,CAMP-001
+CUST-00397,Richard,Gonzalez,richard.gonzalez4098@mail.com,France,2024-04-24,CAMP-001
+CUST-00398,Jennifer,Martin,jennifer.martin7945@webmail.com,India,2023-01-14,CAMP-008
+CUST-00399,Donald,Wilson,donald.wilson4190@inbox.com,United States,2023-11-28,CAMP-008
+CUST-00400,Anthony,Thomas,anthony.thomas6841@mail.com,United Kingdom,2023-12-21,CAMP-006
+CUST-00401,  BARBARA , wilson  , BARBARA.WILSON8996@MAIL.COM ,brazil   ,2023-03-26,CAMP-008
+CUST-00402,  STEVEN , martinez  , STEVEN.MARTINEZ3842@INBOX.COM ,mexico   ,2024-01-24,CAMP-006
+CUST-00403,  JOSHUA , king  , JOSHUA.KING9779@WEBMAIL.COM ,france   ,2023-07-16,CAMP-005
+CUST-00404,  PATRICIA , jones  , PATRICIA.JONES2341@POST.COM ,australia   ,2024-01-27,CAMP-001
+CUST-00405,  ELIZABETH , perez  , ELIZABETH.PEREZ3581@INBOX.COM ,japan   ,2023-04-18,CAMP-006
+CUST-00406,  EMILY , young  , EMILY.YOUNG3806@INBOX.COM ,united kingdom   ,2023-04-10,CAMP-004
+CUST-00407,  CHARLES , anderson  , CHARLES.ANDERSON3915@INBOX.COM ,netherlands   ,2024-09-27,CAMP-005
+CUST-00408,  DAVID , davis  , DAVID.DAVIS8606@POST.COM ,united states   ,2024-01-26,CAMP-006
+CUST-00409,  WILLIAM , wilson  , WILLIAM.WILSON6372@MAIL.COM ,mexico   ,2023-01-17,CAMP-001
+CUST-00410,  DANIEL , thomas  , DANIEL.THOMAS2427@MAIL.COM ,germany   ,2024-01-22,CAMP-002
+CUST-00411,  KENNETH , lopez  , KENNETH.LOPEZ3345@POST.COM ,brazil   ,2023-11-19,CAMP-005
+CUST-00412,  MARY , robinson  , MARY.ROBINSON8517@INBOX.COM ,united states   ,2024-08-07,CAMP-003
+CUST-00413,  KIMBERLY , wilson  , KIMBERLY.WILSON8045@INBOX.COM ,france   ,2023-09-25,CAMP-010
+CUST-00414,  MARGARET , robinson  , MARGARET.ROBINSON9011@WEBMAIL.COM ,united kingdom   ,2024-11-25,CAMP-009
+CUST-00415,  CHARLES , ramirez  , CHARLES.RAMIREZ3863@MAIL.COM ,japan   ,2024-06-24,CAMP-004
+CUST-00416,  SANDRA , hernandez  , SANDRA.HERNANDEZ5836@WEBMAIL.COM ,france   ,2023-08-06,CAMP-010
+CUST-00417,  JOSHUA , jones  , JOSHUA.JONES1589@INBOX.COM ,united states   ,2024-07-22,CAMP-007
+CUST-00418,  JAMES , lewis  , JAMES.LEWIS3978@WEBMAIL.COM ,japan   ,2023-06-10,CAMP-006
+CUST-00419,  MARGARET , lopez  , MARGARET.LOPEZ7728@WEBMAIL.COM ,japan   ,2023-10-03,CAMP-006
+CUST-00420,  JENNIFER , lewis  , JENNIFER.LEWIS4321@MAIL.COM ,united states   ,2023-12-04,CAMP-004
+CUST-00421,  SUSAN , young  , SUSAN.YOUNG412@WEBMAIL.COM ,united kingdom   ,2023-09-20,CAMP-010
+CUST-00422,  MATTHEW , miller  , MATTHEW.MILLER1902@POST.COM ,japan   ,2024-06-30,CAMP-004
+CUST-00423,  MARGARET , martinez  , MARGARET.MARTINEZ8071@POST.COM ,japan   ,2023-05-17,CAMP-007
+CUST-00424,  ASHLEY , torres  , ASHLEY.TORRES5274@POST.COM ,india   ,2024-03-01,CAMP-001
+CUST-00425,  RICHARD , robinson  , RICHARD.ROBINSON2354@MAIL.COM ,canada   ,2023-06-01,CAMP-005
+CUST-00426,  PAUL , lopez  , PAUL.LOPEZ7570@INBOX.COM ,netherlands   ,2023-03-19,CAMP-001
+CUST-00427,  DANIEL , walker  , DANIEL.WALKER6796@WEBMAIL.COM ,united states   ,2024-11-15,CAMP-005
+CUST-00428,  BETTY , harris  , BETTY.HARRIS38@INBOX.COM ,united states   ,2023-08-06,CAMP-006
+CUST-00429,  ANTHONY , taylor  , ANTHONY.TAYLOR7336@INBOX.COM ,brazil   ,2023-11-27,CAMP-002
+CUST-00430,  MARGARET , allen  , MARGARET.ALLEN8749@INBOX.COM ,india   ,2024-05-14,CAMP-010
+CUST-00431,  KENNETH , garcia  , KENNETH.GARCIA9414@MAIL.COM ,australia   ,2024-10-19,CAMP-008
+CUST-00432,  PAUL , lee  , PAUL.LEE9009@WEBMAIL.COM ,brazil   ,2023-12-13,CAMP-010
+CUST-00433,  JOSEPH , johnson  , JOSEPH.JOHNSON4705@MAIL.COM ,japan   ,2024-02-18,CAMP-009
+CUST-00434,  DONNA , hernandez  , DONNA.HERNANDEZ802@POST.COM ,united states   ,2023-10-29,CAMP-004
+CUST-00435,  JOSHUA , lopez  , JOSHUA.LOPEZ7712@POST.COM ,canada   ,2023-03-15,CAMP-004
+CUST-00436,Margaret,Flores,margaret.flores2931@webmail.com,Spain,2023-05-19,CAMP-007
+CUST-00437,Sandra,Garcia,sandra.garcia3633@mail.com,Brazil,2024-07-30,CAMP-006
+CUST-00438,Nancy,Taylor,nancy.taylor107@post.com,France,2023-01-27,CAMP-010
+CUST-00439,Ashley,Hill,ashley.hill689@post.com,Germany,2024-04-09,CAMP-001
+CUST-00440,Emily,Moore,emily.moore82@inbox.com,Netherlands,2023-06-19,CAMP-003
+CUST-00441,Daniel,Lee,daniel.lee7203@inbox.com,Canada,2023-10-01,CAMP-006
+CUST-00442,James,Lee,james.lee9988@webmail.com,Netherlands,2023-07-04,CAMP-008
+CUST-00443,Matthew,White,matthew.white6786@webmail.com,Brazil,2024-02-04,CAMP-007
+CUST-00444,Kenneth,Lee,kenneth.lee5439@post.com,Canada,2023-01-11,CAMP-007
+CUST-00445,Mary,Brown,mary.brown5631@inbox.com,Japan,2023-12-27,CAMP-003
+CUST-00446,Jessica,Williams,jessica.williams6905@webmail.com,United Kingdom,2024-02-01,CAMP-005
+CUST-00447,Ashley,Lewis,ashley.lewis4569@inbox.com,United States,2024-07-08,CAMP-002
+CUST-00448,Mary,Jackson,mary.jackson8852@mail.com,Brazil,2024-01-28,CAMP-006
+CUST-00449,Linda,Rodriguez,linda.rodriguez3237@mail.com,Australia,2024-01-15,CAMP-009
+CUST-00450,Thomas,Anderson,thomas.anderson6696@mail.com,Australia,2023-06-20,CAMP-003
+CUST-00451,Jessica,Lopez,jessica.lopez9354@inbox.com,Mexico,2024-03-10,CAMP-010
+CUST-00452,Daniel,Nguyen,daniel.nguyen2523@webmail.com,United States,2024-01-28,CAMP-006
+CUST-00453,Betty,Williams,betty.williams1958@webmail.com,Germany,2023-09-10,CAMP-001
+CUST-00454,Anthony,Williams,anthony.williams9769@inbox.com,Mexico,2023-06-07,CAMP-007
+CUST-00455,William,King,william.king8728@webmail.com,Mexico,2023-12-27,CAMP-010
+CUST-00456,Linda,White,linda.white711@post.com,Spain,2023-04-13,CAMP-010
+CUST-00457,Sarah,Lee,sarah.lee9260@post.com,Mexico,2023-03-25,CAMP-007
+CUST-00458,Charles,Allen,charles.allen1961@inbox.com,Netherlands,2024-03-22,CAMP-002
+CUST-00459,Charles,Rodriguez,charles.rodriguez8099@post.com,Australia,2024-08-29,CAMP-009
+CUST-00460,Robert,Robinson,robert.robinson2335@webmail.com,India,2023-03-21,CAMP-001
+CUST-00461,Charles,Walker,charles.walker2596@webmail.com,France,2023-02-01,CAMP-002
+CUST-00462,Margaret,Lewis,margaret.lewis6792@webmail.com,Australia,2024-05-13,CAMP-009
+CUST-00463,Steven,Harris,steven.harris3740@inbox.com,Brazil,2023-01-14,CAMP-007
+CUST-00464,Thomas,Young,thomas.young6660@post.com,Brazil,2024-06-26,CAMP-004
+CUST-00465,Jennifer,Torres,jennifer.torres3872@inbox.com,Netherlands,2023-12-13,CAMP-001
+CUST-00466,Richard,Wilson,richard.wilson5336@post.com,Germany,2024-01-08,CAMP-006
+CUST-00467,Donald,Martinez,donald.martinez6507@inbox.com,France,2023-04-03,CAMP-009
+CUST-00468,Kimberly,Nguyen,kimberly.nguyen6983@webmail.com,Brazil,2024-12-28,CAMP-009
+CUST-00469,Sandra,Thompson,sandra.thompson247@webmail.com,Australia,2024-03-26,CAMP-009
+CUST-00470,Patricia,Miller,patricia.miller7351@post.com,Australia,2023-03-19,CAMP-009
+CUST-00471,Joshua,Lopez,joshua.lopez7574@inbox.com,Germany,2023-03-17,CAMP-009
+CUST-00472,Donna,Allen,donna.allen4858@post.com,Spain,2023-03-13,CAMP-006
+CUST-00473,Kimberly,Lee,kimberly.lee2560@post.com,United Kingdom,2023-09-06,CAMP-002
+CUST-00474,Michael,Anderson,michael.anderson2097@inbox.com,Germany,2024-08-28,CAMP-010
+CUST-00475,Donald,Nguyen,donald.nguyen6577@webmail.com,United Kingdom,2024-02-01,CAMP-001
+CUST-00476,Charles,Sanchez,charles.sanchez2996@webmail.com,India,2024-08-02,CAMP-007
+CUST-00477,Nancy,Thomas,nancy.thomas5830@webmail.com,United States,2023-08-17,CAMP-003
+CUST-00478,Robert,Thompson,robert.thompson3970@inbox.com,Brazil,2024-08-12,CAMP-007
+CUST-00479,William,Robinson,william.robinson7217@mail.com,Canada,2024-01-18,CAMP-006
+CUST-00480,Michael,Wilson,michael.wilson1456@mail.com,France,2024-06-11,CAMP-003
+CUST-00481,Charles,Jones,charles.jones4270@post.com,Mexico,2024-12-09,CAMP-003
+CUST-00482,Elizabeth,Gonzalez,elizabeth.gonzalez3038@mail.com,Spain,2023-04-13,CAMP-010
+CUST-00483,Jennifer,Ramirez,jennifer.ramirez1738@webmail.com,United Kingdom,2024-10-23,CAMP-008
+CUST-00484,Emily,Wright,emily.wright5473@post.com,Brazil,2023-04-14,CAMP-003
+CUST-00485,Patricia,Taylor,patricia.taylor1963@webmail.com,Australia,2024-11-07,CAMP-002
+CUST-00486,Robert,Flores,robert.flores3456@inbox.com,Germany,2023-04-21,CAMP-009
+CUST-00487,Patricia,Davis,patricia.davis8509@mail.com,Canada,2024-11-25,CAMP-008
+CUST-00488,Richard,White,richard.white6307@post.com,Spain,2024-01-28,CAMP-005
+CUST-00489,Jennifer,Torres,jennifer.torres7720@post.com,Japan,2024-05-11,CAMP-001
+CUST-00490,David,Lewis,david.lewis5361@post.com,Australia,2024-05-03,CAMP-006
+CUST-00491,Karen,Harris,karen.harris637@webmail.com,Japan,2023-09-29,CAMP-007
+CUST-00492,Jennifer,White,jennifer.white4830@mail.com,Germany,2024-12-06,CAMP-008
+CUST-00493,Michelle,Anderson,michelle.anderson9168@webmail.com,Japan,2023-02-12,CAMP-006
+CUST-00494,Richard,Smith,richard.smith1240@mail.com,India,2024-08-09,CAMP-005
+CUST-00495,Sarah,White,sarah.white1924@inbox.com,United States,2023-02-15,CAMP-004
+CUST-00496,Michelle,Martinez,michelle.martinez4514@webmail.com,Brazil,2023-11-08,CAMP-010
+CUST-00497,Kenneth,Hill,kenneth.hill7429@inbox.com,Netherlands,2024-10-08,CAMP-004
+CUST-00498,David,Williams,david.williams1499@inbox.com,Australia,2023-09-12,CAMP-001
+CUST-00499,Joshua,Wilson,joshua.wilson3344@webmail.com,Spain,2023-12-07,CAMP-007
+CUST-00500,Barbara,Williams,barbara.williams1114@mail.com,Australia,2023-09-07,CAMP-005
+CUST-00101,Paul,Miller,paul.miller4970@post.com,Spain,2023-09-23,CAMP-008
+CUST-00102,Jessica,King,jessica.king7552@inbox.com,Mexico,2023-08-21,CAMP-010
+CUST-00103,Paul,Nguyen,paul.nguyen4048@webmail.com,United Kingdom,2023-03-18,CAMP-009
+CUST-00104,Jessica,Ramirez,jessica.ramirez9410@webmail.com,Mexico,2024-11-27,CAMP-009
+CUST-00105,Joseph,Thompson,joseph.thompson9538@post.com,Canada,2023-10-21,CAMP-003
+CUST-00106,Steven,Gonzalez,steven.gonzalez4835@post.com,United States,2024-06-27,CAMP-004
+CUST-00107,Donald,Martinez,donald.martinez8254@mail.com,Brazil,2024-11-28,CAMP-006
+CUST-00108,Joseph,Clark,joseph.clark7684@mail.com,United States,2023-05-09,CAMP-005
+CUST-00109,Susan,Lee,susan.lee7177@webmail.com,United States,2023-06-18,CAMP-009
+CUST-00110,Betty,Young,betty.young2361@inbox.com,Netherlands,2023-12-05,CAMP-004
+CUST-00111,Paul,Smith,paul.smith3249@mail.com,India,2024-08-02,CAMP-004
+CUST-00112,Patricia,Anderson,patricia.anderson7540@mail.com,India,2023-05-12,CAMP-009
+CUST-00113,Charles,Harris,charles.harris6927@mail.com,Netherlands,2024-08-19,CAMP-002
+CUST-00114,Joseph,Robinson,joseph.robinson2244@mail.com,Canada,2023-09-04,CAMP-010
+CUST-00115,Margaret,Jackson,margaret.jackson8432@inbox.com,Australia,2023-07-13,CAMP-004
+CUST-00116,Charles,Gonzalez,charles.gonzalez229@mail.com,France,2024-10-12,CAMP-001
+CUST-00117,Kimberly,Lewis,kimberly.lewis4966@mail.com,Australia,2023-10-25,CAMP-008
+CUST-00118,Steven,Scott,steven.scott7309@inbox.com,Japan,2023-07-18,CAMP-008
+CUST-00119,William,Nguyen,william.nguyen1513@inbox.com,Netherlands,2023-04-21,CAMP-003
+CUST-00120,Mary,Young,mary.young6175@webmail.com,Brazil,2024-08-26,CAMP-001
+CUST-00201,Repeat,Torres,duplicate.200@repeat.com,United States,2024-07-24,CAMP-004
+CUST-00202,Repeat,Lopez,duplicate.201@repeat.com,Germany,2023-11-11,CAMP-002
+CUST-00203,Repeat,Wright,duplicate.202@repeat.com,India,2023-07-21,CAMP-005
+CUST-00204,Repeat,Robinson,duplicate.203@repeat.com,Germany,2024-07-29,CAMP-002
+CUST-00205,Repeat,King,duplicate.204@repeat.com,Germany,2023-11-06,CAMP-010
+CUST-00206,Repeat,Moore,duplicate.205@repeat.com,Mexico,2023-04-12,CAMP-006
+CUST-00207,Repeat,Lopez,duplicate.206@repeat.com,India,2024-12-26,CAMP-003
+CUST-00208,Repeat,Moore,duplicate.207@repeat.com,Netherlands,2024-01-09,CAMP-008
+CUST-00209,Repeat,Nguyen,duplicate.208@repeat.com,Japan,2023-08-08,CAMP-008
+CUST-00210,Repeat,Lopez,duplicate.209@repeat.com,United Kingdom,2023-06-09,CAMP-005
+CUST-00211,Repeat,Ramirez,duplicate.210@repeat.com,United Kingdom,2024-07-21,CAMP-009
+CUST-00212,Repeat,Wilson,duplicate.211@repeat.com,Canada,2024-03-30,CAMP-001
+CUST-00213,Repeat,Martin,duplicate.212@repeat.com,United States,2024-10-12,CAMP-006
+CUST-00214,Repeat,Wright,duplicate.213@repeat.com,Netherlands,2024-06-22,CAMP-002
+CUST-00215,Repeat,Harris,duplicate.214@repeat.com,Netherlands,2023-08-28,CAMP-001
+CUST-00216,Repeat,Johnson,duplicate.215@repeat.com,Australia,2023-10-04,CAMP-009
+CUST-00217,Repeat,Perez,duplicate.216@repeat.com,Australia,2024-08-22,CAMP-003
+CUST-00218,Repeat,Scott,duplicate.217@repeat.com,Japan,2023-03-05,CAMP-009
+CUST-00219,Repeat,Martinez,duplicate.218@repeat.com,Mexico,2023-06-28,CAMP-003
+CUST-00220,Repeat,Allen,duplicate.219@repeat.com,Spain,2024-05-12,CAMP-002
+CUST-00541,Kimberly,Ramirez,kimberly.ramirez5101@inbox.com,Spain,2024-04-04,CAMP-006
+CUST-00542,Kimberly,Taylor,kimberly.taylor8571@mail.com,Brazil,2024-04-04,CAMP-009
+CUST-00543,Betty,Moore,betty.moore1098@post.com,Australia,2023-06-06,CAMP-005
+CUST-00544,Kenneth,Martin,kenneth.martin6545@mail.com,Spain,2024-12-29,CAMP-003
+CUST-00545,John,Walker,john.walker404@inbox.com,Australia,2023-12-13,CAMP-003
+CUST-00546,David,Anderson,david.anderson1317@mail.com,Japan,2023-03-13,CAMP-005
+CUST-00547,Patricia,Lee,patricia.lee6159@mail.com,Germany,2023-08-11,CAMP-007
+CUST-00548,Anthony,Hill,anthony.hill5086@post.com,France,2023-03-25,CAMP-004
+CUST-00549,Jessica,Thomas,jessica.thomas5664@webmail.com,Netherlands,2024-06-13,CAMP-007
+CUST-00550,John,Thompson,john.thompson1356@post.com,Mexico,2024-06-20,CAMP-010
+CUST-00551,Linda,Smith,linda.smith2432@inbox.com,Mexico,2024-11-03,CAMP-008
+CUST-00552,Betty,Brown,betty.brown533@webmail.com,Netherlands,2023-08-18,CAMP-005
+CUST-00553,Joshua,Harris,joshua.harris2419@post.com,Brazil,2023-06-29,CAMP-004
+CUST-00554,Thomas,Clark,thomas.clark4860@webmail.com,Germany,2023-05-10,CAMP-008
+CUST-00555,Elizabeth,Clark,elizabeth.clark5644@inbox.com,United Kingdom,2024-11-16,CAMP-001
+CUST-00556,Emily,Jackson,emily.jackson9917@inbox.com,France,2023-07-03,CAMP-002
+CUST-00557,Karen,Smith,karen.smith8556@inbox.com,United Kingdom,2024-10-22,CAMP-001
+CUST-00558,Margaret,Thompson,margaret.thompson3065@inbox.com,Canada,2024-09-16,CAMP-001
+CUST-00559,Paul,Ramirez,paul.ramirez4419@inbox.com,India,2023-08-16,CAMP-007
+CUST-00560,Nancy,Perez,nancy.perez2190@mail.com,Spain,2023-02-20,CAMP-007
+CUST-00561,Steven,Ramirez,steven.ramirez6230@mail.com,Canada,2024-11-02,CAMP-003
+CUST-00562,Nancy,Anderson,nancy.anderson1673@post.com,Netherlands,2024-07-13,CAMP-009
+CUST-00563,Charles,Robinson,charles.robinson7029@inbox.com,Japan,2023-10-12,CAMP-007
+CUST-00564,Joshua,Robinson,joshua.robinson7206@inbox.com,India,2024-05-29,CAMP-005
+CUST-00565,Robert,Jones,robert.jones6531@post.com,Canada,2023-06-16,CAMP-007
+CUST-00566,Elizabeth,Robinson,elizabeth.robinson2389@inbox.com,Germany,2023-09-09,CAMP-004
+CUST-00567,James,Garcia,james.garcia5323@webmail.com,Spain,2024-04-19,CAMP-003
+CUST-00568,Patricia,Thomas,patricia.thomas8351@webmail.com,Japan,2024-02-10,CAMP-002
+CUST-00569,Daniel,Nguyen,daniel.nguyen8286@webmail.com,United States,2023-12-15,CAMP-005
+CUST-00570,Matthew,King,matthew.king203@mail.com,United States,2023-01-20,CAMP-009
+CUST-00571,Jennifer,Walker,jennifer.walker8553@inbox.com,Netherlands,2024-05-31,CAMP-002
+CUST-00572,Paul,Martin,paul.martin7206@webmail.com,France,2023-09-22,CAMP-009
+CUST-00573,Lisa,Wilson,lisa.wilson5151@post.com,Australia,2024-07-08,CAMP-008
+CUST-00574,Mark,Flores,mark.flores2117@webmail.com,Mexico,2024-04-22,CAMP-010
+CUST-00575,Anthony,Hernandez,anthony.hernandez3380@post.com,Brazil,2023-10-27,CAMP-007
+CUST-00576,Paul,Allen,paul.allen4320@inbox.com,Australia,2024-12-23,CAMP-008
+CUST-00577,Matthew,Nguyen,matthew.nguyen5087@mail.com,Canada,2024-11-04,CAMP-007
+CUST-00578,Donna,Martinez,donna.martinez8577@webmail.com,Spain,2023-07-31,CAMP-009
+CUST-00579,John,Hill,john.hill6380@post.com,Brazil,2023-08-17,CAMP-002
+CUST-00580,Matthew,Davis,matthew.davis2514@mail.com,Netherlands,2023-09-27,CAMP-009
+CUST-00581,Betty,Torres,betty.torres1500@mail.com,Mexico,2024-10-13,CAMP-006
+CUST-00582,Matthew,Martin,matthew.martin208@webmail.com,India,2024-09-21,CAMP-007
+CUST-00583,Donna,Johnson,donna.johnson6612@inbox.com,Netherlands,2023-02-17,CAMP-001
+CUST-00584,William,Anderson,william.anderson462@inbox.com,Mexico,2024-04-24,CAMP-008
+CUST-00585,John,Young,john.young6520@inbox.com,Germany,2023-01-25,CAMP-010
+CUST-00586,Paul,Miller,paul.miller1203@webmail.com,India,2024-11-04,CAMP-003
+CUST-00587,Kimberly,Young,kimberly.young1017@inbox.com,Mexico,2023-05-31,CAMP-006
+CUST-00588,Jennifer,Martin,jennifer.martin2996@webmail.com,Brazil,2023-03-23,CAMP-001
+CUST-00589,Sarah,Nguyen,sarah.nguyen3620@webmail.com,Spain,2023-06-11,CAMP-002
+CUST-00590,Patricia,Young,patricia.young3140@post.com,Netherlands,2024-01-05,CAMP-001
+CUST-00591,John,Lewis,john.lewis3121@mail.com,Mexico,2023-02-26,CAMP-004
+CUST-00592,Robert,Brown,robert.brown5222@mail.com,Australia,2023-11-04,CAMP-007
+CUST-00593,Karen,Miller,karen.miller6912@webmail.com,Canada,2023-03-17,CAMP-001
+CUST-00594,Joseph,Clark,joseph.clark183@mail.com,Mexico,2024-10-13,CAMP-006
+CUST-00595,Michael,Moore,michael.moore6536@inbox.com,Brazil,2024-04-29,CAMP-003
+CUST-00596,Robert,Young,robert.young3808@webmail.com,India,2023-03-20,CAMP-003
+CUST-00597,Patricia,Allen,patricia.allen8273@post.com,Spain,2023-10-29,CAMP-004
+CUST-00598,Emily,Jones,emily.jones2283@inbox.com,Netherlands,2023-08-14,CAMP-007
+CUST-00599,Elizabeth,Anderson,elizabeth.anderson4430@post.com,Australia,2024-05-26,CAMP-004
+CUST-00600,Joseph,Clark,joseph.clark3655@post.com,Canada,2023-01-22,CAMP-002
+CUST-00601,,White,thomas.white6512@webmail.com,India,2023-07-05,CAMP-003
+CUST-00602,,Gonzalez,lisa.gonzalez2718@inbox.com,Spain,2024-10-31,CAMP-006
+CUST-00603,,Young,joseph.young5319@post.com,United States,2024-11-05,CAMP-002
+CUST-00604,,Rodriguez,elizabeth.rodriguez1482@webmail.com,France,2023-02-15,CAMP-005
+CUST-00605,,White,mary.white3650@inbox.com,India,2023-10-16,CAMP-001
+CUST-00606,,Martin,sarah.martin4794@inbox.com,United Kingdom,2024-08-30,CAMP-004
+CUST-00607,,Walker,andrew.walker8578@webmail.com,United States,2024-12-19,CAMP-001
+CUST-00608,,Allen,robert.allen8531@mail.com,Australia,2024-07-06,CAMP-009
+CUST-00609,,Johnson,nancy.johnson3849@mail.com,France,2023-01-11,CAMP-002
+CUST-00610,,Young,patricia.young5955@mail.com,United States,2024-12-18,CAMP-003
+CUST-00611,,Sanchez,thomas.sanchez2590@post.com,Netherlands,2023-11-20,CAMP-010
+CUST-00612,,Jones,james.jones607@post.com,Brazil,2023-08-09,CAMP-007
+CUST-00613,,Harris,thomas.harris7918@webmail.com,Spain,2023-04-22,CAMP-007
+CUST-00614,,Sanchez,richard.sanchez8736@post.com,Japan,2023-02-12,CAMP-005
+CUST-00615,,White,kenneth.white3205@webmail.com,Australia,2023-02-01,CAMP-008
+CUST-00616,,Thomas,michelle.thomas8513@webmail.com,India,2023-09-16,CAMP-002
+CUST-00617,,Taylor,anthony.taylor2296@inbox.com,Canada,2024-04-07,CAMP-009
+CUST-00618,,Lee,andrew.lee8596@inbox.com,United States,2024-05-13,CAMP-005
+CUST-00619,,Hernandez,betty.hernandez3719@webmail.com,Australia,2023-03-21,CAMP-001
+CUST-00620,,Smith,elizabeth.smith5568@inbox.com,United States,2023-10-18,CAMP-009
+CUST-00621,,White,matthew.white2257@inbox.com,Spain,2023-02-13,CAMP-009
+CUST-00622,,Anderson,michael.anderson7887@post.com,Brazil,2023-03-20,CAMP-002
+CUST-00623,,Robinson,margaret.robinson993@mail.com,Canada,2024-05-24,CAMP-010
+CUST-00624,,Anderson,john.anderson3178@inbox.com,United States,2023-09-01,CAMP-009
+CUST-00625,,Lee,barbara.lee8756@mail.com,Netherlands,2024-04-20,CAMP-001
+CUST-00626,Michelle,,michelle.torres3067@post.com,United States,2024-07-24,CAMP-002
+CUST-00627,Barbara,,barbara.lopez3762@webmail.com,Canada,2024-05-13,CAMP-004
+CUST-00628,Jessica,,jessica.jackson3467@mail.com,Australia,2024-08-30,CAMP-003
+CUST-00629,Margaret,,margaret.robinson265@post.com,Japan,2023-10-13,CAMP-010
+CUST-00630,Margaret,,margaret.anderson1982@post.com,United States,2024-08-25,CAMP-001
+CUST-00631,Daniel,,daniel.torres9787@inbox.com,Brazil,2024-04-13,CAMP-009
+CUST-00632,Ashley,,ashley.brown4218@post.com,United Kingdom,2023-07-12,CAMP-007
+CUST-00633,Betty,,betty.allen5435@inbox.com,Mexico,2024-08-23,CAMP-008
+CUST-00634,Kenneth,,kenneth.smith5985@mail.com,United States,2024-12-27,CAMP-008
+CUST-00635,Sandra,,sandra.hernandez8512@webmail.com,Australia,2024-01-24,CAMP-003
+CUST-00636,William,,william.ramirez1213@webmail.com,Netherlands,2023-06-12,CAMP-002
+CUST-00637,Emily,,emily.brown9295@webmail.com,Netherlands,2024-11-01,CAMP-005
+CUST-00638,Richard,,richard.davis2844@inbox.com,Brazil,2024-09-12,CAMP-001
+CUST-00639,Steven,,steven.robinson312@webmail.com,Netherlands,2023-10-28,CAMP-006
+CUST-00640,Anthony,,anthony.harris1631@mail.com,Germany,2024-10-06,CAMP-002
+CUST-00641,Jessica,,jessica.ramirez4540@mail.com,Germany,2023-04-25,CAMP-006
+CUST-00642,Joseph,,joseph.nguyen7433@webmail.com,Spain,2024-03-13,CAMP-008
+CUST-00643,John,,john.williams5295@mail.com,Australia,2023-08-07,CAMP-005
+CUST-00644,Mark,,mark.harris2872@mail.com,Australia,2024-01-12,CAMP-009
+CUST-00645,Emily,,emily.rodriguez6034@inbox.com,Brazil,2023-02-06,CAMP-010
+CUST-00646,Daniel,Brown,daniel.brown5062@mail.com,,2023-03-20,CAMP-004
+CUST-00647,Joseph,Davis,joseph.davis2121@mail.com,,2023-07-03,CAMP-007
+CUST-00648,Betty,Thompson,betty.thompson4018@inbox.com,,2024-03-22,CAMP-008
+CUST-00649,Steven,Lee,steven.lee8362@inbox.com,,2024-12-31,CAMP-003
+CUST-00650,Mary,Miller,mary.miller9114@webmail.com,,2024-09-30,CAMP-001
+CUST-00651,Mark,Thompson,mark.thompson9423@webmail.com,,2024-01-25,CAMP-008
+CUST-00652,Patricia,Thompson,patricia.thompson751@mail.com,,2023-04-09,CAMP-001
+CUST-00653,Matthew,Davis,matthew.davis7258@webmail.com,,2023-06-10,CAMP-010
+CUST-00654,Lisa,Perez,lisa.perez9573@inbox.com,,2024-11-05,CAMP-006
+CUST-00655,John,Robinson,john.robinson1211@mail.com,,2024-01-15,CAMP-005
+CUST-00656,Steven,Flores,steven.flores4767@post.com,,2023-11-18,CAMP-010
+CUST-00657,Donna,Taylor,donna.taylor8241@post.com,,2023-02-13,CAMP-003
+CUST-00658,Paul,Robinson,paul.robinson5683@inbox.com,,2024-09-22,CAMP-003
+CUST-00659,Steven,Miller,steven.miller6314@webmail.com,,2023-09-10,CAMP-010
+CUST-00660,John,Wright,john.wright4796@webmail.com,,2024-08-18,CAMP-004
+CUST-00661,Michael,Jackson,michael.jackson2630@webmail.com,France,,CAMP-001
+CUST-00662,Paul,Johnson,paul.johnson2959@inbox.com,Netherlands,,CAMP-010
+CUST-00663,Michael,Sanchez,michael.sanchez6515@inbox.com,United Kingdom,,CAMP-009
+CUST-00664,Betty,Johnson,betty.johnson6460@mail.com,Brazil,,CAMP-001
+CUST-00665,Kenneth,Johnson,kenneth.johnson8077@webmail.com,Japan,,CAMP-002
+CUST-00666,Betty,Wilson,betty.wilson5125@mail.com,Japan,,CAMP-004
+CUST-00667,Michelle,Sanchez,michelle.sanchez5965@mail.com,United Kingdom,,CAMP-007
+CUST-00668,James,Harris,james.harris8465@webmail.com,Spain,,CAMP-005
+CUST-00669,Donna,Thompson,donna.thompson3377@mail.com,Mexico,,CAMP-002
+CUST-00670,Emily,Anderson,emily.anderson2832@webmail.com,United Kingdom,,CAMP-006
+CUST-00671,Elizabeth,Moore,elizabeth.moore4100@mail.com,France,,CAMP-001
+CUST-00672,Karen,Perez,karen.perez5983@post.com,Netherlands,,CAMP-007
+CUST-00673,Donald,Martinez,donald.martinez8510@inbox.com,Germany,2024-07-25,
+CUST-00674,Margaret,Wilson,margaret.wilson4538@inbox.com,United Kingdom,2023-05-31,
+CUST-00675,Thomas,Gonzalez,thomas.gonzalez2800@webmail.com,Netherlands,2023-07-17,
+CUST-00676,Daniel,Martinez,daniel.martinez4030@inbox.com,United States,2023-08-08,
+CUST-00677,Lisa,Thompson,lisa.thompson721@webmail.com,Spain,2023-10-23,
+CUST-00678,Paul,Jones,paul.jones9321@webmail.com,United Kingdom,2023-05-20,
+CUST-00679,Matthew,Sanchez,matthew.sanchez5982@post.com,United Kingdom,2024-09-23,
+CUST-00680,Donna,Lopez,donna.lopez3401@post.com,Netherlands,2023-05-18,
+CUST-00681,Patricia,Jones,patricia.jones5001@post.com,Canada,2024-12-20,
+CUST-00682,Donald,Lewis,donald.lewis962@post.com,France,2024-05-28,
+CUST-00683,Richard,Lopez,,Japan,2024-10-10,CAMP-008
+CUST-00684,Lisa,Martin,,France,2023-09-12,CAMP-005
+CUST-00685,Margaret,Moore,,Japan,2023-12-22,CAMP-009
+CUST-00686,Karen,Moore,,France,2024-04-11,CAMP-004
+CUST-00687,Thomas,Johnson,,France,2024-01-08,CAMP-003
+CUST-00688,Betty,Taylor,,United Kingdom,2024-01-04,CAMP-005
+CUST-00689,Ashley,Thompson,,Germany,2023-04-01,CAMP-008
+CUST-00690,David,Martinez,,Mexico,2024-07-03,CAMP-003
+CUST-00691,Kimberly,Harris,,Netherlands,2023-06-08,CAMP-002
+CUST-00692,Paul,Thomas,,Brazil,2023-09-13,CAMP-010
+CUST-00693,Daniel,Garcia,,Brazil,2023-10-12,CAMP-002
+CUST-00694,Mary,Perez,,Brazil,2023-07-07,CAMP-009
+CUST-00695,Ashley,Jackson,,Spain,2024-04-19,CAMP-007
+CUST-00696,Anthony,Anderson,anthony.anderson7343@inbox.com,Canada,2024-07-13,CAMP-001
+CUST-00697,Emily,Nguyen,emily.nguyen3338@inbox.com,Canada,2024-07-02,CAMP-008
+CUST-00698,Matthew,Rodriguez,matthew.rodriguez7095@mail.com,Canada,2024-09-06,CAMP-006
+CUST-00699,Matthew,Lewis,matthew.lewis5744@post.com,France,2024-07-14,CAMP-005
+CUST-00700,Betty,Scott,betty.scott4111@webmail.com,Mexico,2024-08-25,CAMP-008
+CUST-00701,Ashley,Jones,not-an-email,Japan,2024-11-24,CAMP-003
+CUST-00702,Linda,Hill,missing-at-sign.com,Canada,2024-12-03,CAMP-005
+CUST-00703,Daniel,Garcia,@no-local-part.com,Netherlands,2023-04-21,CAMP-002
+CUST-00704,Kimberly,Rodriguez,spaces in@email.com,Canada,2023-11-22,CAMP-007
+CUST-00705,Anthony,Walker,double@@at.com,Australia,2024-05-14,CAMP-004
+CUST-00706,Daniel,Lopez,no-tld@domain,Germany,2024-09-18,CAMP-004
+CUST-00707,Susan,Torres,user@domain.c,Mexico,2023-05-09,CAMP-001
+CUST-00708,Ashley,Hernandez,user@.com,Netherlands,2024-03-27,CAMP-001
+CUST-00709,Lisa,Torres,not-an-email,Brazil,2024-06-11,CAMP-003
+CUST-00710,Emily,Taylor,missing-at-sign.com,Netherlands,2024-03-04,CAMP-009
+CUST-00711,Charles,Lewis,@no-local-part.com,Spain,2024-10-15,CAMP-008
+CUST-00712,Barbara,Lee,spaces in@email.com,United Kingdom,2024-06-22,CAMP-005
+CUST-00713,Margaret,Miller,double@@at.com,United States,2023-04-17,CAMP-004
+CUST-00714,Michelle,Jackson,no-tld@domain,Australia,2024-04-21,CAMP-005
+CUST-00715,Kimberly,Wright,user@domain.c,United States,2024-10-21,CAMP-010
+CUST-00716,Daniel,Anderson,user@.com,Japan,2023-06-02,CAMP-003
+CUST-00717,Kimberly,Johnson,not-an-email,United States,2024-01-14,CAMP-009
+CUST-00718,Anthony,Ramirez,missing-at-sign.com,Australia,2024-12-17,CAMP-005
+CUST-00719,Emily,Harris,@no-local-part.com,Netherlands,2023-10-23,CAMP-003
+CUST-00720,Steven,Miller,spaces in@email.com,Germany,2023-04-23,CAMP-010
+CUST-00721,Michael,Thompson,double@@at.com,Canada,2023-12-22,CAMP-001
+CUST-00722,Barbara,Harris,no-tld@domain,Germany,2023-01-19,CAMP-004
+CUST-00723,Donna,King,user@domain.c,United Kingdom,2024-12-29,CAMP-010
+CUST-00724,Lisa,Harris,user@.com,Germany,2023-06-30,CAMP-008
+CUST-00725,John,Clark,not-an-email,India,2024-07-07,CAMP-008
+CUST-00726,Sarah,Thomas,missing-at-sign.com,United Kingdom,2023-04-03,CAMP-007
+CUST-00727,Kenneth,Flores,@no-local-part.com,India,2024-09-26,CAMP-010
+CUST-00728,Kimberly,Hill,spaces in@email.com,United States,2023-02-28,CAMP-001
+CUST-00729,Linda,Martin,double@@at.com,United States,2023-05-05,CAMP-005
+CUST-00730,Susan,Clark,no-tld@domain,United Kingdom,2024-07-17,CAMP-006
+CUST-00731,Karen,Williams,karen.williams2572@inbox.com,Netherlands,2024-13-45,CAMP-002
+CUST-00732,Jennifer,Harris,jennifer.harris3189@inbox.com,Japan,not-a-date,CAMP-009
+CUST-00733,Michael,Hernandez,michael.hernandez2517@mail.com,United States,31/12/2023,CAMP-006
+CUST-00734,Ashley,Scott,ashley.scott265@post.com,India,2023-02-30,CAMP-001
+CUST-00735,Lisa,Hernandez,lisa.hernandez2283@webmail.com,Canada,2024-00-10,CAMP-003
+CUST-00736,Charles,Martinez,charles.martinez4713@webmail.com,India,15-01-2023,CAMP-009
+CUST-00737,Daniel,Harris,daniel.harris2001@post.com,India,2024-01-32,CAMP-007
+CUST-00738,Joshua,Lewis,joshua.lewis743@post.com,Mexico,2019-06-01,CAMP-001
+CUST-00739,Anthony,Lopez,anthony.lopez1203@mail.com,India,2026-01-01,CAMP-008
+CUST-00740,Margaret,Miller,margaret.miller1750@inbox.com,Brazil,2024-13-45,CAMP-003
+CUST-00741,Kenneth,Brown,kenneth.brown5953@webmail.com,Brazil,not-a-date,CAMP-010
+CUST-00742,Richard,Hernandez,richard.hernandez2976@post.com,Japan,31/12/2023,CAMP-005
+CUST-00743,Mary,Williams,mary.williams6233@webmail.com,Netherlands,2023-02-30,CAMP-010
+CUST-00744,Elizabeth,Thomas,elizabeth.thomas7619@post.com,Germany,2024-00-10,CAMP-004
+CUST-00745,Thomas,Robinson,thomas.robinson7910@post.com,India,15-01-2023,CAMP-006
+CUST-00746,James,Walker,james.walker108@post.com,Japan,2024-01-32,CAMP-001
+CUST-00747,Daniel,Wilson,daniel.wilson2264@post.com,Australia,2019-06-01,CAMP-008
+CUST-00748,Jessica,Jackson,jessica.jackson3205@inbox.com,Germany,2026-01-01,CAMP-010
+CUST-00749,Michael,Taylor,michael.taylor823@inbox.com,Spain,2024-13-45,CAMP-001
+CUST-00750,Kimberly,Anderson,kimberly.anderson2339@webmail.com,France,not-a-date,CAMP-004
+CUST-00751,Barbara,Taylor,barbara.taylor8954@inbox.com,France,31/12/2023,CAMP-003
+CUST-00752,Michael,Williams,michael.williams4323@post.com,Mexico,2023-02-30,CAMP-002
+CUST-00753,Jessica,Wilson,jessica.wilson2272@mail.com,United Kingdom,2024-00-10,CAMP-004
+CUST-00754,Charles,Scott,charles.scott4700@inbox.com,United Kingdom,15-01-2023,CAMP-010
+CUST-00755,Jessica,Jones,jessica.jones2251@webmail.com,Australia,2024-01-32,CAMP-007
+CUST-00756,Michelle,Perez,michelle.perez8405@mail.com,India,2024-04-11,CAMP-999
+CUST-00757,Donald,Lewis,donald.lewis8558@webmail.com,Japan,2024-06-13,CAMP-ABC
+CUST-00758,Patricia,Flores,patricia.flores9332@inbox.com,Canada,2023-04-06,C-1001
+CUST-00759,Paul,Moore,paul.moore7425@webmail.com,Canada,2023-11-16,UNKNOWN
+CUST-00760,Nancy,Sanchez,nancy.sanchez950@post.com,Spain,2023-11-17,CAMP-
+CUST-00761,Robert,Sanchez,robert.sanchez6185@mail.com,Brazil,2024-01-31,0
+CUST-00762,Kimberly,Davis,kimberly.davis9963@post.com,Japan,2024-11-21,CAMP-101
+CUST-00763,Charles,Smith,charles.smith5365@mail.com,Japan,2024-04-14,CAMP-102
+CUST-00764,Thomas,Jackson,thomas.jackson7861@webmail.com,Canada,2024-01-03,CAMP-103
+CUST-00765,Paul,Nguyen,paul.nguyen8749@post.com,Spain,2023-11-09,CAMP-104
+CUST-00766,Joseph,Young,joseph.young7185@webmail.com,Mexico,2023-01-12,CAMP-105
+CUST-00767,Steven,Lopez,steven.lopez9709@post.com,Japan,2024-11-07,CAMP-106
+CUST-00768,Joshua,Lopez,joshua.lopez8872@webmail.com,Canada,2024-10-09,CAMP-107
+CUST-00769,Anthony,Scott,anthony.scott2684@mail.com,France,2023-01-27,CAMP-108
+CUST-00770,Joseph,Taylor,joseph.taylor1934@webmail.com,Mexico,2023-01-25,CAMP-109
+CUST-00771,Kenneth,Brown,kenneth.brown7791@post.com,India,2023-09-17,CAMP-110
+CUST-00772,Sandra,Martinez,sandra.martinez6689@webmail.com,Japan,2023-05-15,CAMP-111
+CUST-00773,Susan,Taylor,susan.taylor8189@mail.com,Brazil,2024-02-04,CAMP-112
+CUST-00774,Donna,Young,donna.young5745@webmail.com,Germany,2023-01-08,CAMP-005
+CUST-00775,Jennifer,Nguyen,jennifer.nguyen224@webmail.com,Canada,2024-04-23,CAMP-009
+CUST-00776,Andrew,Jackson,andrew.jackson3920@inbox.com,Canada,2024-06-03,CAMP-006
+CUST-00777,Mark,Clark,mark.clark9145@inbox.com,Japan,2024-11-27,CAMP-001
+CUST-00778,Margaret,Gonzalez,margaret.gonzalez5881@post.com,Netherlands,2024-05-19,CAMP-001
+CUST-00779,Sandra,Perez,sandra.perez7616@inbox.com,Spain,2024-06-10,CAMP-009
+CUST-00780,Lisa,Robinson,lisa.robinson8914@post.com,Canada,2023-05-13,CAMP-005
+CUST-00781,Michael,Martinez,michael.martinez2943@post.com,United States,2023-03-28,CAMP-006
+CUST-00782,Joseph,Thomas,joseph.thomas4441@mail.com,Netherlands,2023-10-30,CAMP-006
+CUST-00783,Charles,Martin,charles.martin6674@mail.com,Netherlands,2023-06-07,CAMP-009
+CUST-00784,Ashley,Thompson,ashley.thompson1526@mail.com,France,2024-02-19,CAMP-009
+CUST-00785,Barbara,Anderson,barbara.anderson9717@inbox.com,Spain,2024-09-28,CAMP-005
+CUST-00786,Joshua,Allen,joshua.allen9177@inbox.com,Brazil,2024-05-21,CAMP-002
+CUST-00787,Donald,Anderson,donald.anderson5265@inbox.com,Spain,2023-12-02,CAMP-010
+CUST-00788,Andrew,Taylor,andrew.taylor8674@inbox.com,Spain,2023-10-23,CAMP-006
+CUST-00789,Kenneth,Torres,kenneth.torres9706@inbox.com,Netherlands,2024-10-12,CAMP-006
+CUST-00790,Kimberly,Moore,kimberly.moore1814@mail.com,Germany,2023-07-29,CAMP-007
+,Mary,Harris,mary.harris6253@mail.com,Canada,2024-04-26,CAMP-007
+,Elizabeth,Young,elizabeth.young5487@webmail.com,Japan,2024-09-04,CAMP-009
+,Mary,Allen,mary.allen8996@mail.com,Japan,2023-12-14,CAMP-004
+,Joshua,Taylor,joshua.taylor2725@inbox.com,Australia,2023-10-02,CAMP-007
+,Sandra,Lee,sandra.lee7486@webmail.com,Netherlands,2024-09-03,CAMP-010
+,Barbara,Torres,barbara.torres5756@post.com,Spain,2024-02-01,CAMP-008
+,Michael,Moore,michael.moore7809@mail.com,United States,2023-07-19,CAMP-005
+,Patricia,Davis,patricia.davis1979@inbox.com,Canada,2024-03-06,CAMP-010
+,Steven,Martinez,steven.martinez8014@webmail.com,India,2024-11-12,CAMP-003
+,Kimberly,Allen,kimberly.allen4149@post.com,France,2024-12-05,CAMP-003
+,Lisa,Harris,lisa.harris9387@webmail.com,United Kingdom,2023-09-28,CAMP-001
+,Anthony,Perez,anthony.perez334@post.com,Canada,2024-01-25,CAMP-004
+CUST-00803,Linda,Gonzalez,linda.gonzalez4286@inbox.com,United Kingdom,2023-05-05,CAMP-007
+CUST-00804,Mary,Ramirez,mary.ramirez1421@mail.com,Japan,2023-09-18,CAMP-009
+CUST-00805,Donna,Garcia,donna.garcia8439@inbox.com,Mexico,2023-05-17,CAMP-001
+CUST-00806,Patricia,Miller,patricia.miller7578@post.com,Australia,2024-10-26,CAMP-006
+CUST-00807,David,Davis,david.davis9695@post.com,India,2023-05-08,CAMP-010
+CUST-00808,Patricia,Wright,patricia.wright2008@inbox.com,Australia,2023-01-03,CAMP-006
+CUST-00809,Betty,Thompson,betty.thompson2101@mail.com,Australia,2023-01-01,CAMP-003
+CUST-00810,Patricia,Wright,patricia.wright3694@mail.com,United States,2024-02-07,CAMP-004
+CUST-00811,Sarah,Gonzalez,sarah.gonzalez4238@webmail.com,Mexico,2023-02-12,CAMP-003
+CUST-00812,Donald,Torres,donald.torres1564@post.com,Canada,2023-01-31,CAMP-006
+CUST-00813,Matthew,Flores,matthew.flores7899@post.com,France,2023-04-15,CAMP-007
+CUST-00814,Kimberly,Young,kimberly.young8999@mail.com,Brazil,2023-12-03,CAMP-004
+CUST-00815,Michael,Flores,michael.flores6558@mail.com,Spain,2023-09-16,CAMP-005
+CUST-00816,Mary,Martin,mary.martin9226@inbox.com,France,2023-01-10,CAMP-002
+CUST-00817,Daniel,Smith,daniel.smith2006@webmail.com,India,2024-05-15,CAMP-003
+CUST-00818,Donna,Harris,donna.harris8307@mail.com,Canada,2023-09-01,CAMP-002
+CUST-00819,Daniel,Anderson,daniel.anderson6460@post.com,Germany,2023-05-01,CAMP-001
+CUST-00820,Lisa,Johnson,lisa.johnson937@inbox.com,United States,2024-12-21,CAMP-010
+CUST-00821,Andrew,Taylor,andrew.taylor8270@webmail.com,United States,2023-09-11,CAMP-004
+CUST-00822,Thomas,Sanchez,thomas.sanchez6290@inbox.com,United States,2024-12-31,CAMP-001
+CUST-00823,James,Hernandez,james.hernandez6665@mail.com,Canada,2024-11-16,CAMP-001
+CUST-00824,Barbara,Rodriguez,barbara.rodriguez5293@webmail.com,Mexico,2024-08-29,CAMP-010
+CUST-00825,Karen,Nguyen,karen.nguyen9029@post.com,Germany,2023-03-21,CAMP-010
+CUST-00826,John,Clark,john.clark9948@post.com,United States,2024-11-19,CAMP-010
+CUST-00827,Emily,King,emily.king2864@mail.com,France,2024-03-25,CAMP-005
+CUST-00828,Anthony,Anderson,anthony.anderson3333@mail.com,Netherlands,2023-05-21,CAMP-004
+CUST-00829,Susan,Hernandez,susan.hernandez1006@inbox.com,Germany,2023-12-30,CAMP-005
+CUST-00830,Joseph,King,joseph.king2748@mail.com,Mexico,2024-04-05,CAMP-002
+CUST-00831,Patricia,Wright,patricia.wright3677@post.com,Brazil,2024-12-03,CAMP-007
+CUST-00832,Barbara,Miller,barbara.miller8362@mail.com,France,2023-09-19,CAMP-010
+CUST-00833,James,Gonzalez,james.gonzalez1257@inbox.com,Mexico,2024-06-14,CAMP-004
+CUST-00834,John,Moore,john.moore5080@post.com,Australia,2023-07-20,CAMP-003
+CUST-00835,Daniel,Taylor,daniel.taylor2047@webmail.com,India,2023-11-11,CAMP-003
+CUST-00836,Karen,Flores,karen.flores9303@inbox.com,Australia,2024-05-06,CAMP-005
+CUST-00837,Matthew,Martinez,matthew.martinez1979@inbox.com,India,2023-06-28,CAMP-003
+CUST-00838,Mark,Martinez,mark.martinez1131@post.com,Spain,2024-11-11,CAMP-009
+CUST-00839,James,Nguyen,james.nguyen5109@post.com,Netherlands,2023-10-07,CAMP-001
+CUST-00840,Sandra,Gonzalez,sandra.gonzalez2599@mail.com,Canada,2024-07-02,CAMP-010
+CUST-00841,Robert,Moore,robert.moore7175@post.com,Brazil,2024-12-19,CAMP-009
+CUST-00842,Nancy,Jones,nancy.jones1210@webmail.com,United Kingdom,2024-04-29,CAMP-006
+CUST-00843,Joshua,Brown,joshua.brown1428@inbox.com,France,2024-06-27,CAMP-002
+CUST-00844,Mary,Lee,mary.lee133@webmail.com,Brazil,2024-02-04,CAMP-006
+CUST-00845,Emily,Lee,emily.lee2965@webmail.com,United Kingdom,2024-12-03,CAMP-009
+CUST-00846,Michelle,Wright,michelle.wright9750@post.com,Spain,2024-12-17,CAMP-005
+CUST-00847,Thomas,Wright,thomas.wright5063@post.com,United Kingdom,2023-11-08,CAMP-004
+CUST-00848,Elizabeth,Clark,elizabeth.clark4993@inbox.com,Netherlands,2023-04-25,CAMP-006
+CUST-00849,Mark,Harris,mark.harris8766@post.com,India,2023-09-29,CAMP-004
+CUST-00850,Richard,Garcia,richard.garcia6009@mail.com,Germany,2023-11-09,CAMP-002
+CUST-00851,Thomas,Robinson,thomas.robinson1768@post.com,France,2023-04-10,CAMP-001
+CUST-00852,Charles,Miller,charles.miller6951@webmail.com,Australia,2023-08-08,CAMP-008
+CUST-00853,Kimberly,Perez,kimberly.perez7909@mail.com,Netherlands,2023-03-15,CAMP-005
+CUST-00854,Joshua,Moore,joshua.moore2891@mail.com,Mexico,2024-07-09,CAMP-006
+CUST-00855,Kimberly,Taylor,kimberly.taylor5704@mail.com,France,2023-06-14,CAMP-004
+CUST-00856,Daniel,Jackson,daniel.jackson1138@mail.com,Japan,2023-12-06,CAMP-008
+CUST-00857,Mark,Clark,mark.clark1288@post.com,Brazil,2023-01-10,CAMP-008
+CUST-00858,Paul,Young,paul.young4098@post.com,Spain,2024-06-21,CAMP-004
+CUST-00859,Donald,Flores,donald.flores8781@mail.com,Germany,2024-12-14,CAMP-008
+CUST-00860,Sarah,Clark,sarah.clark8751@webmail.com,India,2024-03-21,CAMP-005
+CUST-00861,William,Gonzalez,william.gonzalez8566@post.com,Mexico,2024-03-23,CAMP-002
+CUST-00862,Karen,Hernandez,karen.hernandez1227@webmail.com,Australia,2023-08-07,CAMP-001
+CUST-00863,Sarah,Hernandez,sarah.hernandez1277@webmail.com,Brazil,2024-06-21,CAMP-001
+CUST-00864,Susan,Miller,susan.miller588@mail.com,Germany,2024-12-27,CAMP-003
+CUST-00865,Jessica,Torres,jessica.torres6750@post.com,Australia,2024-01-12,CAMP-007
+CUST-00866,Nancy,King,nancy.king5446@post.com,Netherlands,2023-02-06,CAMP-006
+CUST-00867,Joseph,Martinez,joseph.martinez7952@inbox.com,Mexico,2023-02-16,CAMP-010
+CUST-00868,Lisa,Johnson,lisa.johnson7243@mail.com,France,2023-10-06,CAMP-007
+CUST-00869,Thomas,Lee,thomas.lee5491@inbox.com,Brazil,2024-04-16,CAMP-001
+CUST-00870,Jennifer,Lee,jennifer.lee3603@post.com,Mexico,2024-12-24,CAMP-003
+CUST-00871,Margaret,Nguyen,margaret.nguyen9212@mail.com,Japan,2024-07-01,CAMP-002
+CUST-00872,Patricia,Taylor,patricia.taylor4943@webmail.com,Brazil,2024-10-21,CAMP-007
+CUST-00873,Kenneth,Jackson,kenneth.jackson4496@inbox.com,France,2024-05-18,CAMP-006
+CUST-00874,Karen,Martin,karen.martin7030@inbox.com,Germany,2023-01-29,CAMP-006
+CUST-00875,Andrew,Lewis,andrew.lewis5886@post.com,Netherlands,2023-06-12,CAMP-003
+CUST-00876,Kenneth,Young,kenneth.young4605@mail.com,United States,2024-11-09,CAMP-006
+CUST-00877,William,Hernandez,william.hernandez2591@post.com,Germany,2024-03-25,CAMP-004
+CUST-00878,James,Lewis,james.lewis9270@mail.com,Germany,2024-02-05,CAMP-004
+CUST-00879,Donna,Smith,donna.smith8124@webmail.com,United Kingdom,2023-05-19,CAMP-009
+CUST-00880,Kimberly,Clark,kimberly.clark1345@webmail.com,India,2023-11-06,CAMP-010
+CUST-00881,Daniel,Torres,daniel.torres8717@mail.com,United Kingdom,2024-03-03,CAMP-002
+CUST-00882,Donald,Clark,donald.clark4704@mail.com,Netherlands,2024-01-28,CAMP-005
+CUST-00883,Ashley,Brown,ashley.brown986@inbox.com,France,2023-06-03,CAMP-007
+CUST-00884,Sarah,King,sarah.king8295@post.com,United States,2023-12-20,CAMP-009
+CUST-00885,Mary,Miller,mary.miller5846@post.com,Australia,2023-11-06,CAMP-003
+CUST-00886,Ashley,Thompson,ashley.thompson4140@webmail.com,United Kingdom,2024-05-11,CAMP-010
+CUST-00887,Patricia,Hernandez,patricia.hernandez7490@post.com,Brazil,2024-10-29,CAMP-003
+CUST-00888,Kenneth,Perez,kenneth.perez6001@mail.com,Canada,2024-08-12,CAMP-007
+CUST-00889,James,King,james.king2380@webmail.com,Mexico,2023-03-15,CAMP-010
+CUST-00890,Lisa,White,lisa.white1230@inbox.com,Netherlands,2023-02-18,CAMP-003
+CUST-00891,Daniel,King,daniel.king1478@inbox.com,Japan,2024-02-29,CAMP-010
+CUST-00892,Sarah,White,sarah.white5670@mail.com,Mexico,2023-06-05,CAMP-001
+CUST-00893,Thomas,Young,thomas.young9852@webmail.com,Canada,2023-05-27,CAMP-008
+CUST-00894,Sandra,Jackson,sandra.jackson747@post.com,Germany,2023-06-27,CAMP-010
+CUST-00895,Betty,Johnson,betty.johnson212@mail.com,Australia,2024-05-04,CAMP-010
+CUST-00896,Kimberly,Harris,kimberly.harris9028@inbox.com,Netherlands,2023-03-08,CAMP-009
+CUST-00897,Susan,Williams,susan.williams1408@mail.com,India,2023-12-01,CAMP-005
+CUST-00898,Joseph,Nguyen,joseph.nguyen9810@mail.com,Australia,2023-11-16,CAMP-004
+CUST-00899,Steven,Harris,steven.harris8768@post.com,Brazil,2024-02-10,CAMP-002
+CUST-00900,Margaret,Hill,margaret.hill3908@mail.com,United States,2023-06-03,CAMP-001
+CUST-00901,Donna,Allen,donna.allen1798@webmail.com,India,2024-04-09,CAMP-003
+CUST-00902,Emily,White,emily.white4408@mail.com,Netherlands,2024-11-19,CAMP-006
+CUST-00903,Lisa,Walker,lisa.walker3004@webmail.com,India,2024-01-03,CAMP-003
+CUST-00904,Sarah,White,sarah.white7471@mail.com,United States,2024-11-16,CAMP-010
+CUST-00905,Steven,Nguyen,steven.nguyen6417@mail.com,Canada,2023-05-28,CAMP-005
+CUST-00906,Mark,Allen,mark.allen7628@mail.com,India,2023-05-28,CAMP-006
+CUST-00907,Elizabeth,Rodriguez,elizabeth.rodriguez6911@inbox.com,Mexico,2024-01-06,CAMP-008
+CUST-00908,Nancy,Williams,nancy.williams152@webmail.com,Netherlands,2024-11-12,CAMP-007
+CUST-00909,Margaret,Perez,margaret.perez7018@webmail.com,Spain,2023-06-24,CAMP-010
+CUST-00910,Joseph,Anderson,joseph.anderson240@inbox.com,Netherlands,2023-02-28,CAMP-004
+CUST-00911,Sandra,Perez,sandra.perez643@inbox.com,France,2023-11-05,CAMP-008
+CUST-00912,Linda,Thomas,linda.thomas8023@mail.com,United States,2023-03-07,CAMP-003
+CUST-00913,Michael,Torres,michael.torres3352@inbox.com,Netherlands,2024-10-11,CAMP-007
+CUST-00914,Steven,Thomas,steven.thomas6590@post.com,United States,2023-11-19,CAMP-003
+CUST-00915,Jennifer,Young,jennifer.young9714@post.com,Australia,2024-05-31,CAMP-010
+CUST-00916,Richard,Thompson,richard.thompson1955@webmail.com,Netherlands,2023-03-15,CAMP-002
+CUST-00917,James,Hill,james.hill3703@mail.com,Germany,2023-09-15,CAMP-005
+CUST-00918,Donald,Wright,donald.wright2234@post.com,France,2023-09-08,CAMP-007
+CUST-00919,Linda,Gonzalez,linda.gonzalez4181@inbox.com,Brazil,2024-04-07,CAMP-001
+CUST-00920,Anthony,Thompson,anthony.thompson9990@webmail.com,Japan,2023-04-20,CAMP-005
+CUST-00921,Margaret,Lopez,margaret.lopez5493@post.com,Germany,2023-12-21,CAMP-004
+CUST-00922,Barbara,White,barbara.white666@post.com,France,2023-07-03,CAMP-006
+CUST-00923,Michelle,Thomas,michelle.thomas5761@inbox.com,India,2023-12-16,CAMP-006
+CUST-00924,Joseph,Torres,joseph.torres9421@mail.com,Netherlands,2023-04-22,CAMP-008
+CUST-00925,Kimberly,Jackson,kimberly.jackson8346@mail.com,Canada,2023-11-08,CAMP-007
+CUST-00926,Kenneth,Clark,kenneth.clark441@inbox.com,Australia,2023-09-29,CAMP-005
+CUST-00927,Susan,Lee,susan.lee8437@webmail.com,India,2023-05-05,CAMP-005
+CUST-00928,Lisa,Scott,lisa.scott1807@webmail.com,Australia,2024-08-09,CAMP-008
+CUST-00929,Robert,Davis,robert.davis9005@mail.com,Mexico,2023-05-01,CAMP-001
+CUST-00930,Joseph,Martin,joseph.martin541@mail.com,Brazil,2024-01-03,CAMP-009
+CUST-00931,David,Thomas,david.thomas9909@webmail.com,India,2023-09-12,CAMP-002
+CUST-00932,Nancy,Clark,nancy.clark3396@webmail.com,Spain,2023-04-09,CAMP-010
+CUST-00933,Jennifer,Perez,jennifer.perez5978@webmail.com,India,2024-08-26,CAMP-010
+CUST-00934,Mark,Hill,mark.hill1654@mail.com,Australia,2024-07-20,CAMP-007
+CUST-00935,Richard,Walker,richard.walker3920@webmail.com,France,2023-04-27,CAMP-003
+CUST-00936,Thomas,Thomas,thomas.thomas1339@post.com,India,2024-06-30,CAMP-010
+CUST-00937,Thomas,Walker,thomas.walker3791@mail.com,Canada,2024-05-17,CAMP-009
+CUST-00938,Donna,Clark,donna.clark1497@post.com,Australia,2024-06-11,CAMP-001
+CUST-00939,Thomas,Gonzalez,thomas.gonzalez6201@webmail.com,Brazil,2024-10-22,CAMP-004
+CUST-00940,Thomas,Perez,thomas.perez7107@post.com,Germany,2023-06-27,CAMP-003
+CUST-00941,Michael,Robinson,michael.robinson7468@inbox.com,United Kingdom,2023-04-05,CAMP-010
+CUST-00942,Matthew,Martin,matthew.martin5441@webmail.com,Spain,2023-09-16,CAMP-008
+CUST-00943,Richard,Allen,richard.allen5433@webmail.com,Mexico,2024-07-04,CAMP-006
+CUST-00944,Kenneth,Smith,kenneth.smith2345@post.com,India,2023-10-17,CAMP-003
+CUST-00945,Lisa,Gonzalez,lisa.gonzalez3180@webmail.com,Germany,2023-01-26,CAMP-001
+CUST-00946,Daniel,Torres,daniel.torres5537@mail.com,Australia,2024-01-22,CAMP-007
+CUST-00947,Sarah,Clark,sarah.clark8658@mail.com,Canada,2024-08-29,CAMP-009
+CUST-00948,Michelle,Sanchez,michelle.sanchez6285@webmail.com,Germany,2023-05-06,CAMP-003
+CUST-00949,Karen,Martin,karen.martin8440@mail.com,Japan,2024-04-23,CAMP-001
+CUST-00950,Elizabeth,Flores,elizabeth.flores8235@webmail.com,United States,2023-03-29,CAMP-001
+CUST-00951,Sandra,Gonzalez,sandra.gonzalez6714@inbox.com,United Kingdom,2023-09-03,CAMP-006
+CUST-00952,James,Rodriguez,james.rodriguez9767@inbox.com,Canada,2023-05-03,CAMP-004
+CUST-00953,Donald,Nguyen,donald.nguyen6478@webmail.com,India,2023-06-08,CAMP-006
+CUST-00954,Jessica,Wilson,jessica.wilson1716@post.com,United States,2023-02-23,CAMP-002
+CUST-00955,Anthony,Sanchez,anthony.sanchez5489@webmail.com,United States,2024-01-22,CAMP-007
+CUST-00956,Jennifer,Clark,jennifer.clark7446@post.com,United States,2023-05-28,CAMP-003
+CUST-00957,Anthony,White,anthony.white8459@mail.com,Japan,2023-07-31,CAMP-006
+CUST-00958,Joseph,Allen,joseph.allen3723@mail.com,United Kingdom,2024-01-24,CAMP-009
+CUST-00959,Nancy,Hill,nancy.hill171@post.com,United States,2023-08-14,CAMP-007
+CUST-00960,Michelle,Gonzalez,michelle.gonzalez3860@post.com,Japan,2024-04-19,CAMP-004
+CUST-00961,Robert,Young,robert.young1591@post.com,Germany,2024-09-21,CAMP-008
+CUST-00962,Andrew,Johnson,andrew.johnson8012@mail.com,Mexico,2024-12-24,CAMP-003
+CUST-00963,Michelle,Moore,michelle.moore8287@inbox.com,Australia,2023-08-03,CAMP-001
+CUST-00964,Susan,Clark,susan.clark1865@inbox.com,United Kingdom,2023-06-10,CAMP-004
+CUST-00965,Kimberly,Jones,kimberly.jones3570@post.com,Germany,2023-06-09,CAMP-007
+CUST-00966,John,Martin,john.martin2108@mail.com,Mexico,2023-07-09,CAMP-002
+CUST-00967,William,Jackson,william.jackson264@post.com,United Kingdom,2024-05-14,CAMP-006
+CUST-00968,Barbara,Thompson,barbara.thompson6867@inbox.com,Mexico,2023-11-29,CAMP-001
+CUST-00969,Linda,Lee,linda.lee5309@post.com,Brazil,2023-06-25,CAMP-009
+CUST-00970,Nancy,Harris,nancy.harris2432@inbox.com,Mexico,2024-03-24,CAMP-008
+CUST-00971,Linda,Harris,linda.harris2838@inbox.com,Australia,2024-06-21,CAMP-009
+CUST-00972,Steven,Clark,steven.clark7082@post.com,Japan,2024-05-12,CAMP-001
+CUST-00973,Jennifer,Allen,jennifer.allen3247@inbox.com,India,2024-12-23,CAMP-005
+CUST-00974,Emily,Jackson,emily.jackson3347@webmail.com,France,2024-08-07,CAMP-009
+CUST-00975,Steven,Flores,steven.flores5596@post.com,United States,2024-11-17,CAMP-003
+CUST-00976,Anthony,King,anthony.king185@post.com,Mexico,2023-11-07,CAMP-001
+CUST-00977,Matthew,Hernandez,matthew.hernandez8814@webmail.com,United States,2023-04-26,CAMP-010
+CUST-00978,Margaret,Nguyen,margaret.nguyen432@post.com,Canada,2024-09-02,CAMP-006
+CUST-00979,Thomas,White,thomas.white6440@inbox.com,United States,2023-03-23,CAMP-005
+CUST-00980,Matthew,White,matthew.white4351@mail.com,Brazil,2023-11-27,CAMP-006
+CUST-00981,Paul,Garcia,paul.garcia9697@mail.com,Canada,2024-03-25,CAMP-005
+CUST-00982,Daniel,Ramirez,daniel.ramirez8107@post.com,Mexico,2024-01-25,CAMP-005
+CUST-00983,Patricia,Robinson,patricia.robinson5840@mail.com,Netherlands,2024-02-01,CAMP-006
+CUST-00984,Betty,Martin,betty.martin3364@webmail.com,Germany,2024-10-28,CAMP-007
+CUST-00985,Robert,Davis,robert.davis1588@post.com,United Kingdom,2023-12-09,CAMP-010
+CUST-00986,Kenneth,Sanchez,kenneth.sanchez4735@mail.com,Australia,2024-11-18,CAMP-003
+CUST-00987,Paul,Miller,paul.miller8505@post.com,Canada,2024-11-19,CAMP-004
+CUST-00988,Donald,Perez,donald.perez3092@inbox.com,India,2024-12-18,CAMP-001
+CUST-00989,Daniel,Hill,daniel.hill6837@mail.com,Spain,2024-04-17,CAMP-004
+CUST-00990,Margaret,Walker,margaret.walker9841@post.com,Netherlands,2024-08-14,CAMP-003
+CUST-00991,David,Jackson,david.jackson8684@webmail.com,Brazil,2023-02-12,CAMP-007
+CUST-00992,John,Robinson,john.robinson1953@webmail.com,Mexico,2023-01-11,CAMP-005
+CUST-00993,William,Torres,william.torres6789@mail.com,Japan,2024-01-08,CAMP-005
+CUST-00994,Daniel,Lopez,daniel.lopez3502@inbox.com,Canada,2023-02-06,CAMP-008
+CUST-00995,Charles,Sanchez,charles.sanchez9744@mail.com,Mexico,2024-09-20,CAMP-001
+CUST-00996,Kenneth,Lopez,kenneth.lopez6557@inbox.com,Japan,2024-07-11,CAMP-006
+CUST-00997,Kenneth,Martin,kenneth.martin3881@mail.com,Spain,2023-09-14,CAMP-009
+CUST-00998,Emily,Perez,emily.perez6687@post.com,Japan,2024-07-25,CAMP-002
+CUST-00999,Mary,White,mary.white7089@webmail.com,Japan,2023-08-31,CAMP-009
+CUST-01000,Donna,Taylor,donna.taylor1035@mail.com,United Kingdom,2023-08-21,CAMP-007
